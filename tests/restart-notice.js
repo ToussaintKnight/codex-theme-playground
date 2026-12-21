@@ -1,0 +1,36 @@
+/* Only the offscreen test host responds to these requests. It cannot write settings. */
+const el = s => document.querySelector(s);
+const checks=[];
+const check=(name,condition)=>{if(!condition)throw Error(name);checks.push(name)};
+const content=()=>el('#modal').textContent;
+const close=()=>el('#modal [data-do=close]').click();
+const clear=()=>!el('#restartGuide')&&!content().includes('主题已写入');
+const verify=async (name,title)=>{
+ const panel=el('#restartGuide');
+ check(name+'Title',el('#modal').open&&el('#heading').textContent===title);
+ check(name+'Content',panel&&['完全退出','重新打开','Codex','ChatGPT','⌘Q','保存工作','任务完成','仅刷新页面或关闭窗口不会生效','模拟器可以保持打开'].every(x=>panel.textContent.includes(x)));
+ check(name+'Action',!!el('#body button[autofocus][data-do=close]')&&!el('#body button:not([data-do=close])')&&!el('#modal [data-do=direct]'));
+ const box=el('#modal').getBoundingClientRect(),ack=el('#body button').getBoundingClientRect();
+ check(name+'Visible',box.top>=0&&box.left>=0&&box.right<=innerWidth&&box.bottom<=innerHeight&&ack.bottom<=box.bottom&&el('#body').scrollWidth<=el('#body').clientWidth);
+ await new Promise(resolve=>setTimeout(resolve,75));
+ check(name+'Stable',el('#modal').open&&document.contains(panel));
+};
+const before=JSON.stringify(state);
+applyDialog();
+check('advanceNotice',content().includes('退出并重开'));
+await copyTheme(false);
+check('copyOnly',clear()&&content().includes('已复制'));
+await commit(false);
+check('cancellation',clear()&&content().includes('已取消')&&!el('[data-do=direct]').disabled);
+await commit(false);
+check('failure',clear()&&content().includes('test write failure')&&!el('[data-do=direct]').disabled);
+await commit(true);
+await verify('restore','外观已恢复');
+close();
+check('close',!el('#modal').open&&!el('#restartGuide'));
+applyDialog();
+await commit(false);
+await verify('apply','主题已写入');
+check('draftKept',JSON.stringify(state)===before);
+check('noScriptErrors',!window.__errors.length);
+return {checks,viewport:[innerWidth,innerHeight],text:content(),errors:window.__errors};

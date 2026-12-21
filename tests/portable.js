@@ -16,6 +16,7 @@ try{
   check('diff',!!document.querySelector('.diffLine'));
   click('[data-do=apply]');
   check('copyable',M.decode(document.querySelector('#outputCode').value).theme.surface===active().theme.surface);
+  check('relaunchHint',document.querySelector('#body').textContent.includes('⌘Q')&&!document.querySelector('#restartGuide'));
   check('safe',!document.querySelector('[data-do=direct]'));
   click('#modal [data-do=close]');
   check('noClip',document.body.scrollWidth<=innerWidth&&document.querySelector('#main').scrollWidth<=document.querySelector('#main').clientWidth);

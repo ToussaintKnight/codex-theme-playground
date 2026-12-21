@@ -2,7 +2,7 @@
 
 ## Offline HTML
 
-Download an HTML file and SHA256SUMS from the same [release](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.0). Compare its SHA-256 digest with the corresponding line before opening it. The manifest checks transfer integrity. A matching digest alone cannot establish the publisher's identity.
+Download an HTML file and SHA256SUMS from the same [release](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1). Compare its SHA-256 digest with the corresponding line before opening it. The manifest checks transfer integrity. A matching digest alone cannot establish the publisher's identity.
 
 ```sh
 shasum -a 256 Codex-Theme-Playground.html

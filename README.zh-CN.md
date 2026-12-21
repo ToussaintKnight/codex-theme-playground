@@ -4,11 +4,11 @@
 
 给 Codex 和 ChatGPT 桌面端用的离线主题编辑器。先看对话、代码差异和长文，再把一行 `codex-theme-v1` 主题码导入 Appearance。便携版只有一个 HTML 文件，无需安装、服务器或 API 密钥。
 
-[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.0/Codex-Theme-Playground.zh-CN.html)　[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.0/Codex-Theme-Playground.html)　[**直接挑选 144 份主题码**](docs/PALETTES.md)　[English](README.md)
+[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.zh-CN.html)　[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.html)　[**直接挑选 144 份主题码**](docs/PALETTES.md)　[English](README.md)
 
 ![从外观设置打开配色库，在同一段代码上试三种颜色并导出主题](docs/assets/preview.gif)
 
-[配色库静图](docs/assets/gallery.png) · [浅色代码对比](docs/assets/light.png) · [深色代码对比](docs/assets/dark.png) · [v2.0.0 下载和校验值](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.0)
+[配色库静图](docs/assets/gallery.png) · [浅色代码对比](docs/assets/light.png) · [深色代码对比](docs/assets/dark.png) · [v2.0.1 下载和校验值](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1)
 
 ## 不下载也能试一套
 
@@ -48,4 +48,4 @@ node tools/gallery.cjs
 
 [贡献说明](CONTRIBUTING.md) · [可选的 macOS 构建及恢复](docs/MAC.md) · [安全和隐私](SECURITY.zh-CN.md) · [变更记录](CHANGELOG.md) · [使用范围](LICENSE)
 
-由独立开发者维护，与 OpenAI 无官方隶属或背书关系。适配提供 v1 主题导入入口的桌面版。可选的 Mac 源码版通过系统确认后可写入本机外观设置，便携版只导出文本。
+由独立开发者维护，与 OpenAI 无官方隶属或背书关系。适配提供 v1 主题导入入口的桌面版。可选的 Mac 源码版直接写入后，请先保存工作，切回 Codex（ChatGPT 桌面端），按 **⌘Q** 完全退出，再重新打开。只刷新或关窗口不会生效。便携版只导出文本。

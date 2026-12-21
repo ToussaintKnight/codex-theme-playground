@@ -96,7 +96,7 @@ function quick(s){
   const t=active(s).theme;
   return '<div class="utility" id="quick"><div class="fast quickMode">'+btn('themes',esc(DATA.themes[active(s).codeThemeId].label)+' ∨','familyName')+segment('variant',['Light','Dark'],current(s)==='dark'?'Dark':'Light')+'</div>'+
     '<div class="fast">'+['accent','surface','ink'].map((k,i)=>btn('color',dot(t[k])+['强调','背景','文字'][i],'','data-color="'+k+'" data-quick="1"')).join('')+'</div>'+
-    '<div class="fast fonts">'+M.slots.map((k,i)=>btn('font',['界面','正文','代码'][i]+'<small>'+esc(M.fontName(t.fonts,k))+'</small>','','data-key="'+k+'"')).join('')+'</div>'+
+    '<div class="fast fonts">'+M.slots.map((k,i)=>btn('font',['界面字体','正文字体','代码字体'][i]+'<small>'+esc(M.fontName(t.fonts,k))+'</small>','','data-key="'+k+'"')).join('')+'</div>'+
     '<label>对比度<input id="quickContrast" type="range" min="0" max="100" value="'+t.contrast+'"><output>'+t.contrast+'</output></label></div>';
 }
 function side(view,q,s){

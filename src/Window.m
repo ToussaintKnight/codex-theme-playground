@@ -80,7 +80,10 @@ typedef void (^Reply)(id,NSString *);
 -(void)webView:(WKWebView *)web didFinishNavigation:(WKNavigation *)nav {
   [web evaluateJavaScript:@"document.body.dataset.ready==='true' && !!document.querySelector('#themeButton') && !!document.querySelector('[data-do=apply]')" completionHandler:^(id ok,NSError *err){if(err||![ok boolValue]){receipt(@"error");return;}
 #ifdef FIXTURE
-    NSString *action=@"const q=M.initial().dark;q.theme.accent='#667799';const save=await request('apply',{theme:q,mode:true,sizes:null});const next=await request('read');const back=await request('restore');return save.saved&&next.dark.theme.accent==='#667799'&&back.saved;";
+    NSString *action=@"state.mode='dark';state.dark.theme.accent='#667799';applyDialog();await commit(false);"
+      "const saved=document.querySelector('#restartGuide')?.textContent.includes('⌘Q')&&document.querySelector('#heading').textContent==='主题已写入';"
+      "const next=await request('read');applyDialog();await commit(true);"
+      "return saved&&next.dark.theme.accent==='#667799'&&document.querySelector('#restartGuide')?.textContent.includes('完全退出')&&document.querySelector('#heading').textContent==='外观已恢复';";
     [web callAsyncJavaScript:action arguments:@{} inFrame:nil inContentWorld:WKContentWorld.pageWorld completionHandler:^(id passed,NSError *failure){
         if(failure)NSLog(@"fixture %@",failure.userInfo);
         receipt([passed boolValue]?@"ready":@"bridge-failed");
@@ -158,7 +161,7 @@ typedef void (^Reply)(id,NSString *);
 #endif
     NSAlert *alert=[NSAlert new];BOOL restore=[op isEqual:@"restore"];
     alert.messageText=restore?@"恢复上一次应用前的外观？":@"将这份主题应用到本机 ChatGPT？";
-    alert.informativeText=[result[@"summary"] stringByAppendingString:@"\n\n只保存以上项目，写入前备份。运行中的窗口可能需要重新打开 ChatGPT 才会刷新。"];
+    alert.informativeText=[result[@"summary"] stringByAppendingString:@"\n\n只保存以上项目，写入前备份。保存后请切回 Codex（ChatGPT 桌面端），按 ⌘Q 完全退出，再重新打开，主题才会生效。"];
     [alert addButtonWithTitle:restore?@"恢复设置":@"确认应用"];[alert addButtonWithTitle:@"取消"];
     [alert beginSheetModalForWindow:self.window completionHandler:^(NSModalResponse answer){
       if(answer!=NSAlertFirstButtonReturn||!admitted()){self.transaction=NO;reply(@{@"cancelled":@YES},nil);return;}

@@ -67,6 +67,10 @@ trust_level = "untrusted"
     check('commentsAndUnrelatedKeys',data()['projects']==initial['projects'] and '# Keep this comment' in path.read_text() and '# changed' in path.read_text())
     check('appearanceOnlyBackup','projects' not in (home/'Library/Application Support/Codex Theme Playground/restore.json').read_text())
     reject('duplicateNoWrite',lambda:dry(q))
+    try:dry(q)
+    except x.Issue as issue:
+        check('repeatHint','本次未写入' in str(issue) and '⌘Q' in str(issue) and '完全退出' in str(issue))
+    else:raise AssertionError('repeatHint')
     restore={'op':'restore'}
     path.write_text(path.read_text().replace('sansFontSize = 16','sansFontSize = 14'))
     reject('restoreRespectsLaterEdit',lambda:dry(restore))

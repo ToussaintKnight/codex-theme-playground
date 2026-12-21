@@ -6,10 +6,21 @@
 @property NSMutableArray *bridge;
 @property NSWindow *window;
 @property int round;
+@property BOOL outcomes;
+@property int applyAttempt;
 @end
 @implementation Review
 -(void)userContentController:(WKUserContentController *)c didReceiveScriptMessage:(WKScriptMessage *)message replyHandler:(void (^)(id, NSString*))reply {
   [self.bridge addObject:message.body];
+  if(self.outcomes){
+    NSString *op=message.body[@"op"];
+    if([op isEqual:@"apply"]){
+      self.applyAttempt++;
+      if(self.applyAttempt==2){reply(@{@"error":@"test write failure"},nil);return;}
+      if(self.applyAttempt>=3){reply(@{@"saved":@YES,@"message":@"已保存2 项设置，未更改其他配置。"},nil);return;}
+    }
+    if([op isEqual:@"restore"]){reply(@{@"saved":@YES,@"message":@"已恢复2 项设置，未更改其他配置。"},nil);return;}
+  }
   reply(@{@"cancelled":@YES},nil);
 }
 -(void)webView:(WKWebView *)w didFailProvisionalNavigation:(WKNavigation *)n withError:(NSError *)e{NSLog(@"%@",e);exit(4);}
@@ -38,7 +49,7 @@
 int main(int argc,char **argv){@autoreleasepool{
   if(argc<6)return 1;
   [NSApplication sharedApplication];[NSApp setActivationPolicy:NSApplicationActivationPolicyProhibited];
-  Review *r=[Review new];r.script=@(argv[2]);r.root=@(argv[3]);r.bridge=[NSMutableArray array];
+  Review *r=[Review new];r.script=@(argv[2]);r.root=@(argv[3]);r.bridge=[NSMutableArray array];r.outcomes=(argc==7 && !strcmp(argv[6],"--outcomes"));
   WKWebViewConfiguration *cfg=[WKWebViewConfiguration new];cfg.websiteDataStore=WKWebsiteDataStore.nonPersistentDataStore;
   [cfg.userContentController addScriptMessageHandlerWithReply:r contentWorld:WKContentWorld.pageWorld name:@"studio"];
   [cfg.userContentController addUserScript:[[WKUserScript alloc] initWithSource:@"window.__errors=[];window.addEventListener('error',e=>__errors.push(e.message+' '+e.lineno+' '+e.filename),true);window.addEventListener('unhandledrejection',e=>__errors.push(String(e.reason)))" injectionTime:WKUserScriptInjectionTimeAtDocumentStart forMainFrameOnly:YES]];

@@ -242,7 +242,7 @@ function applyDialog(){
  const d=clone(active()),code=M.encode(d),dark=d.variant==='dark',ratio=M.ratio(d.theme.ink,d.theme.surface);
  const bad=ratio<1.5;
  show('应用到 ChatGPT',themeSummary(d)+(ratio<4.5?'<p class="warn">'+(bad?'正文与背景过于接近，已暂停直接应用。请先调整。':'文字与背景对比较低，建议先看一下长对话。')+'</p>':'')+
- '<h3>直接应用到此 Mac</h3><p>只修改'+(dark?'深色':'浅色')+'主题和对应的代码配色。下一步会列出改动并要求确认，先备份再保存。运行中的窗口可能需要重新打开应用才能显示。</p>'+
+ '<h3>直接应用到此 Mac</h3><p>只修改'+(dark?'深色':'浅色')+'主题和对应的代码配色。下一步会列出改动并要求确认，先备份再保存。写入后需完全退出并重开 Codex（ChatGPT 桌面端），主题才会生效。</p>'+
  '<label><input type="checkbox" id="includeSizes">同时写入全局字号 · 界面 '+state.ui+' / 正文 '+state.content+' / 代码 '+state.code+' px</label>'+
  '<label><input type="checkbox" id="setMode">把颜色模式也切到 '+(dark?'Dark':'Light')+'，关闭跟随系统</label>'+
  '<div class="bar">'+btn('restore','恢复上一次应用','outline')+'<span class="spacer"></span>'+btn('direct','检查并应用…','primary',bad?'disabled':'')+'</div>'+
@@ -261,8 +261,14 @@ async function commit(restore){
   const result=await request(restore?'restore':'apply',payload);
   if(result.cancelled){notice('已取消，未写入配置。');return}
   if(result.saved){
-    hide();
-    show('已核对本机配置', '<p>'+esc(result.message)+'</p><p class="warn">已保存到本机。请在 ChatGPT 的 Appearance 查看显示效果。如果窗口仍保留旧外观，可在当前任务完成后重开客户端。程序不会替你退出。</p><div class="bar">'+btn('close','完成','primary')+btn('open','打开设置 ↗','outline')+'</div>');
+    show(restore?'外观已恢复':'主题已写入',
+      '<div id="restartGuide" role="status">'+
+      '<strong>完全退出并重开客户端后，主题才会生效</strong>'+
+      '<p>请先保存工作，等正在运行的任务完成。</p>'+
+      '<p>切回 <b>Codex（ChatGPT 桌面端）</b>，按 <kbd>⌘Q</kbd> 完全退出，再重新打开。</p>'+
+      '<p>仅刷新页面或关闭窗口不会生效。模拟器可以保持打开。</p></div>'+
+      '<div class="bar"><small class="grow">'+esc(result.message)+'</small>'+btn('close','知道了','primary','autofocus')+'</div>',
+      'restartNotice');
   }else notice(result.message||'未写入。');
  }catch(e){notice(e.message)}finally{busy=false;btns.forEach(x=>x.disabled=false);if(modal.open&&$('[data-do=direct]')&&M.ratio(editing.theme.surface,editing.theme.ink)<1.5)$('[data-do=direct]').disabled=true}
 }
@@ -349,7 +355,6 @@ async function act(action,b){
  case 'copy':case 'transfer':await copyTheme(action==='transfer');break;
  case 'apply':applyDialog();break;
  case 'direct':case 'restore':await commit(action==='restore');break;
- case 'open':await request('settings');break;
  }
 }
 document.addEventListener('click',e=>{

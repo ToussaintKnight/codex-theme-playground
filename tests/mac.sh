@@ -9,6 +9,10 @@ python3 -B tests/runtime.py >"$tmp/runtime.json"
 clang -fobjc-arc -framework AppKit -framework WebKit tests/View.m -o "$tmp/view"
 python3 -B tools/web.py "$tmp/web"
 "$tmp/view" "$tmp/web/index.html" "$PWD/tests/interactions.js" "$tmp/desktop" 1280 790
+for w in "960 680" "640 510"; do
+  set -- $w
+  "$tmp/view" "$tmp/web/index.html" "$PWD/tests/restart-notice.js" "$tmp/notice-$1" "$1" "$2" --outcomes
+done
 python3 -B tools/portable.py
 for lang in "" ".zh-CN"; do
   for width in 1240 820 390; do
@@ -28,6 +32,11 @@ for name in ('desktop-0.json','desktop-1.json'):
     result=get(name)
     assert result.get('checks') and not result['errors'] and not result.get('fail'),result
     print(name,len(result['checks']))
+for name in ('notice-640-0.json','notice-960-0.json'):
+    view=get(name)
+    assert not view['errors'] and len(view['checks'])>=17
+    assert [i['op'] for i in view['bridge']]==['copy','apply','apply','restore','apply']
+    print(name,len(view['checks']))
 files=list(d.glob('offline*.json'))
 assert len(files)==6
 for file in files:

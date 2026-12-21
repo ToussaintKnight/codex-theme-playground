@@ -188,3 +188,8 @@
 撤销「|Before “
 」前|”
 0% 雾面最浓|0% diffuse
+
+界面字体|UI font
+正文字体|Body font
+代码字体|Code font
+如导入后仍显示旧主题，请先保存工作，切回 Codex（ChatGPT 桌面端），按 ⌘Q 完全退出后再打开。仅刷新或关闭窗口无效。|If the old theme remains after import, save your work, switch to Codex (ChatGPT desktop) and quit the app completely (⌘Q on Mac). Reopen it to load the theme. Refreshing or closing a window alone is insufficient.

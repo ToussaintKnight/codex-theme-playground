@@ -1,5 +1,11 @@
 # Changes
 
+## v2.0.1
+
+- A successful direct write or restore now explains how to quit and reopen Codex (ChatGPT desktop). The dialog stays on screen until dismissed. The tool never closes the client.
+- The portable editions show import troubleshooting alongside the export code.
+- Preview controls now identify UI, body and code font pickers by name.
+
 ## v2.0.0
 
 First packaged edition of Codex Theme Playground.

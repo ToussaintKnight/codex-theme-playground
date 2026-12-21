@@ -133,6 +133,12 @@ pre{user-select:text;-webkit-user-select:text}
 .compose .bar{font-size:.88em;color:var(--muted)}.compose .primary{width:32px;height:32px;border-radius:50%}
 .composer .caption{margin:9px auto 0;text-align:center;color:var(--muted);font-size:.8em}
 #modal{width:min(655px,calc(100vw - 32px));max-width:none;max-height:min(85vh,880px);background:var(--sheet);color:var(--ink);padding:0;border:1px solid var(--border);border-radius:21px;box-shadow:0 20px 100px #0003;overflow:auto;--fp-settings-accent:var(--link);--fp-settings-border:var(--border)}
+#modal.restartNotice{width:min(500px,calc(100vw - 32px))}
+#restartGuide{padding:15px 16px;background:var(--surface);border:1px solid var(--border);border-radius:13px}
+#restartGuide strong{display:block;font-size:15px;line-height:1.5}
+#modal #restartGuide p{font-size:13px;color:var(--ink);margin-top:8px}
+#modal #restartGuide p:last-child{color:var(--muted)}
+#restartGuide kbd{display:inline-block;font:600 13px system-ui;border-radius:5px;border:1px solid var(--border);background:var(--sheet);padding:1px 6px;white-space:nowrap}
 #modal::backdrop{background:rgb(0 0 0/.28)}
 #modal[open]{display:flex;flex-direction:column}
 #modal header{display:flex;align-items:center;justify-content:space-between;padding:15px 17px 12px 23px}

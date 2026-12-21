@@ -2,7 +2,7 @@
 
 ## 离线 HTML
 
-从同一份 [发布附件](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.0) 下载所需 HTML 和 SHA256SUMS。打开前核对 SHA-256 与文件名对应的那一行。校验值可以发现传输错误，发布者身份还需单独核实。
+从同一份 [发布附件](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1) 下载所需 HTML 和 SHA256SUMS。打开前核对 SHA-256 与文件名对应的那一行。校验值可以发现传输错误，发布者身份还需单独核实。
 
 ```sh
 shasum -a 256 Codex-Theme-Playground.html

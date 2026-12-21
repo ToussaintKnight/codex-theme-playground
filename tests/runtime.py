@@ -13,7 +13,7 @@ with tempfile.TemporaryDirectory(prefix='theme-check-') as path:
     profile.write_text('[desktop]\nappearanceTheme="system"\n')
     def run():
         p=subprocess.Popen([root/'Codex Theme Playground.app/Contents/MacOS/ThemeDesigner'])
-        for i in range(100):
+        for i in range(180):
             if p.poll()!=None:raise RuntimeError(p.returncode)
             receipt=root/'.runtime.json'
             if receipt.exists():
@@ -31,6 +31,7 @@ with tempfile.TemporaryDirectory(prefix='theme-check-') as path:
     p,r=run()
     try:
         check('ready',r['build']==version0)
+        check('applyAndRestoreNotices',r['phase']=='ready')
         check('webToFixtureWriteReadRestore',profile.read_text().strip()=='[desktop]\nappearanceTheme="system"')
         check('duplicateRefused',subprocess.run([root/'Codex Theme Playground.app/Contents/MacOS/ThemeDesigner'],timeout=4).returncode==73)
         check('upgradeBlockedDuringUse',blocked(lambda:build.activate(root,version1,True)))

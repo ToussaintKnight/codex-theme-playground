@@ -4,11 +4,11 @@
 
 An offline theme editor for Codex and ChatGPT desktop. Preview chat, code review and long-form text, then copy a `codex-theme-v1` string into Appearance. The portable edition is a single HTML file with no installer, server or API key.
 
-[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.0/Codex-Theme-Playground.html)　[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.0/Codex-Theme-Playground.zh-CN.html)　[**Browse 144 theme codes**](docs/PALETTES.md)　[中文说明](README.zh-CN.md)
+[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.html)　[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.zh-CN.html)　[**Browse 144 theme codes**](docs/PALETTES.md)　[中文说明](README.zh-CN.md)
 
 ![Starting in Appearance, picking a palette, reviewing the same code in three color schemes and exporting a theme](docs/assets/preview.gif)
 
-[Still gallery](docs/assets/gallery.png) · [Light diff](docs/assets/light.png) · [Dark diff](docs/assets/dark.png) · [v2.0.0 downloads and checksums](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.0)
+[Still gallery](docs/assets/gallery.png) · [Light diff](docs/assets/light.png) · [Dark diff](docs/assets/dark.png) · [v2.0.1 downloads and checksums](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1)
 
 ## Try one without downloading anything
 
@@ -48,4 +48,4 @@ node tools/gallery.cjs
 
 [Contribution guide](CONTRIBUTING.md) · [Optional macOS build and restore](docs/MAC.md) · [Security and privacy](SECURITY.md) · [Changes](CHANGELOG.md) · [Usage terms](LICENSE)
 
-Independent project. OpenAI does not maintain or endorse it. Compatibility targets desktop versions with the v1 theme importer. The optional Mac source build includes a confirmation step for local settings changes. The portable editions only export text.
+Independent project. OpenAI does not maintain or endorse it. Compatibility targets desktop versions with the v1 theme importer. After a confirmed direct write in the optional Mac build, save your work, switch to Codex (ChatGPT desktop), press **⌘Q** to quit fully, then reopen the client. Refreshing or closing a window alone is insufficient. The portable editions only export text.

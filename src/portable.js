@@ -15,6 +15,6 @@ function applyDialog(){
    '<p>复制后在客户端设置里打开 Appearance，选择 <strong>'+ (d.variant==='light'?'Light':'Dark')+'</strong>。点击 Theme 行的向下箭头，粘贴后选择 Import theme。</p>'+
    '<div class="bar">'+btn('copy','复制主题码','primary')+btn('close','返回预览','outline')+'</div>'+
    '<textarea id="outputCode" readonly aria-label="Theme code" spellcheck="false">'+esc(M.encode(d))+'</textarea>'+
-   '<p>字号和玻璃细调不随主题码导入。请先保存旧主题码，以便恢复。</p><p id="status" role="status"></p>');
+   '<p>字号和玻璃细调不随主题码导入。请先保存旧主题码，以便恢复。</p><p>如导入后仍显示旧主题，请先保存工作，切回 Codex（ChatGPT 桌面端），按 ⌘Q 完全退出后再打开。仅刷新或关闭窗口无效。</p><p id="status" role="status"></p>');
   $('#outputCode').onclick=e=>e.currentTarget.select();
 }
