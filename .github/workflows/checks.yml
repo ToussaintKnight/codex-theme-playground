@@ -22,3 +22,7 @@ jobs:
         run: |
           node tools/gallery.cjs
           git diff --exit-code -- docs/PALETTES.md docs/assets/palettes.svg
+      - name: Compare the two live demos with all 144 codes
+        run: |
+          node tools/demo.cjs
+          node tests/demo.cjs

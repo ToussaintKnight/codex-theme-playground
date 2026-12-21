@@ -1,14 +1,16 @@
 # Codex Theme Playground
 
-**用同一段代码试 72 套配色，留下你读起来最舒服的一套。**
+**同一段代码，换种光线。** 给 Codex 和 ChatGPT 桌面端试 72 套配色，再把喜欢的那套复制到外观设置。
 
-给 Codex 和 ChatGPT 桌面端用的离线主题编辑器。先看对话、代码差异和长文，再把一行 `codex-theme-v1` 主题码导入 Appearance。便携版只有一个 HTML 文件，无需安装、服务器或 API 密钥。
+[**在线试色 →**](https://toussaintknight.github.io/codex-theme-playground/zh-CN.html)　[暮玫鸢尾 · 深色](https://toussaintknight.github.io/codex-theme-playground/zh-CN.html#03-dark)　[羊皮酒红 · 浅色](https://toussaintknight.github.io/codex-theme-playground/zh-CN.html#06-light)　[竹影青玉 · 深色](https://toussaintknight.github.io/codex-theme-playground/zh-CN.html#05-dark)
 
-[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.zh-CN.html)　[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.html)　[**直接挑选 144 份主题码**](docs/PALETTES.md)　[English](README.md)
+[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.1.0/Codex-Theme-Playground.zh-CN.html)　[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.1.0/Codex-Theme-Playground.html)　[**直接挑选 144 份主题码**](docs/PALETTES.md)　[English](README.md)
 
-![从外观设置打开配色库，在同一段代码上试三种颜色并导出主题](docs/assets/preview.gif)
+[![从外观设置打开配色库，在同一段代码上试三种颜色并导出主题](docs/assets/preview.gif)](https://toussaintknight.github.io/codex-theme-playground/zh-CN.html)
 
-[配色库静图](docs/assets/gallery.png) · [浅色代码对比](docs/assets/light.png) · [深色代码对比](docs/assets/dark.png) · [v2.0.1 下载和校验值](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1)
+[配色库静图](docs/assets/gallery.png) · [浅色代码对比](docs/assets/light.png) · [深色代码对比](docs/assets/dark.png) · [v2.1.0 下载和校验值](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.1.0)
+
+在线版可以用方向键逐套比较、切换深浅、复制主题码或分享当前配色的链接。想改字体、字号、语义色或对话样文，下载离线 HTML 后直接打开。无需安装、服务端或 API 密钥。
 
 ## 不下载也能试一套
 
@@ -44,8 +46,14 @@ python3 -B tools/portable.py
 node tests/model.cjs
 python3 -B tests/check.py
 node tools/gallery.cjs
+node tools/demo.cjs
+node tests/demo.cjs
 ```
 
-[贡献说明](CONTRIBUTING.md) · [可选的 macOS 构建及恢复](docs/MAC.md) · [安全和隐私](SECURITY.zh-CN.md) · [变更记录](CHANGELOG.md) · [使用范围](LICENSE)
+在线版生成在 `dist/site/`。两种语言的 144 份主题码都会和静态配色库核对。欢迎[推荐一套配色](https://github.com/ToussaintKnight/codex-theme-playground/issues/new?template=palette.md)，说明它让你更容易看清哪种修改。请只用虚构的例子。
+
+仓库公开供个人使用和评估，保留原作权利，未授予通用开源或再分发许可。
+
+[贡献说明](CONTRIBUTING.md) · [可选的 macOS 构建及恢复](docs/MAC.zh-CN.md) · [安全和隐私](SECURITY.zh-CN.md) · [变更记录](CHANGELOG.md) · [使用范围](LICENSE)
 
 由独立开发者维护，与 OpenAI 无官方隶属或背书关系。适配提供 v1 主题导入入口的桌面版。可选的 Mac 源码版直接写入后，请先保存工作，切回 Codex（ChatGPT 桌面端），按 **⌘Q** 完全退出，再重新打开。只刷新或关窗口不会生效。便携版只导出文本。

@@ -1,5 +1,7 @@
 # Build the optional Mac app
 
+[中文](MAC.zh-CN.md)
+
 The [offline HTML](../README.md) is the simplest way to try a theme. This source build adds a local settings adapter and Chinese confirmation dialogs. Keep it in one stable, user-writable checkout. A local build is tied to its build directory, ad hoc signed, and intended for its builder. No compiled app is distributed here.
 
 ## Requirements

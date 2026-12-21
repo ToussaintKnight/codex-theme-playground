@@ -1,0 +1,34 @@
+// Run in a nonpersistent WKWebView. Capture copies in memory, leaving the clipboard alone.
+const el=id=>document.getElementById(id),checks=[];
+function ok(value,name){if(!value)throw Error(name);checks.push(name)}
+const wait=()=>new Promise(done=>setTimeout(done,20));
+const press=key=>document.body.dispatchEvent(new KeyboardEvent('keydown',{key,bubbles:true}));
+const writes=[];
+Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:s=>{writes.push(s);return Promise.resolve()}}});
+ok(el('number').textContent==='Nº 34','default');
+el('light').click();el('copy').click();el('share').click();await wait();
+ok(location.hash==='#34-light' && el('language').hash==='#34-light','light links');
+ok(writes[0]?.startsWith('codex-theme-v1:') && JSON.parse(writes[0].slice('codex-theme-v1:'.length)).variant==='light','copy theme');
+ok(writes[1]===document.querySelector('link[rel="canonical"]').href+'#34-light','copy link');
+el('next').click();el('palettes').firstElementChild.click();
+ok(location.hash==='#37-light','page and choose');
+el('prev').click();ok(el('count').textContent==='3 / 6','page back');
+el('shuffle').click();ok(location.hash!=='#37-light','shuffle');
+location.hash='#03-dark';await wait();
+ok(el('number').textContent==='Nº 03' && el('dark').getAttribute('aria-pressed')==='true','deep link');
+press('ArrowLeft');ok(location.hash==='#02-dark','left');
+press('ArrowRight');ok(location.hash==='#03-dark','right');
+location.hash='#999-light';await wait();
+ok(el('number').textContent==='Nº 34' && el('dark').getAttribute('aria-pressed')==='true','unknown palette');
+location.hash='#05-dark?sample=example';await wait();el('share').click();await wait();
+ok(writes.at(-1).endsWith('#34-dark')&&!writes.at(-1).includes('sample'),'invalid text ignored');
+navigator.clipboard.writeText=()=>Promise.reject(Error('blocked'));
+el('copy').click();await wait();
+ok(!el('manual').hidden && el('manual').value.startsWith('codex-theme-v1:'),'manual code');
+el('share').click();await wait();
+ok(el('manual').value===document.querySelector('link[rel="canonical"]').href+'#34-dark','manual link');
+el('dark').click();
+ok(el('manual').hidden && el('manual').value==='','clear stale selection');
+ok(document.documentElement.scrollWidth<=innerWidth,'fits');
+ok(!window.__errors.length,'no page errors');
+return {checks,errors:window.__errors,lang:document.documentElement.lang};

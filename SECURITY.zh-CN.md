@@ -1,8 +1,14 @@
 # 安全和隐私
 
+[English](SECURITY.md)
+
+## 在线试色
+
+[GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) 托管静态文件，会为安全目的记录访问 IP。试色页没有项目分析脚本、草稿存储、外部素材或本机设置接口。分享按钮只复制固定格式的网址，片段部分只包含预设编号和深浅模式。复制操作只在点击时请求写入剪贴板。请勿将私人内容放入网址、问题报告或截图。需要完全离线时请下载下方版本。
+
 ## 离线 HTML
 
-从同一份 [发布附件](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1) 下载所需 HTML 和 SHA256SUMS。打开前核对 SHA-256 与文件名对应的那一行。校验值可以发现传输错误，发布者身份还需单独核实。
+从同一份 [发布附件](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.1.0) 下载所需 HTML 和 SHA256SUMS。打开前核对 SHA-256 与文件名对应的那一行。校验值可以发现传输错误，发布者身份还需单独核实。
 
 ```sh
 shasum -a 256 Codex-Theme-Playground.html
@@ -14,9 +20,15 @@ shasum -a 256 Codex-Theme-Playground.html
 
 ## 本机 Mac 版
 
-构建前请阅读 [Mac 构建说明](docs/MAC.md) 和代码。源码构建不需要安装器、提权、登录启动项或内置凭据。使用 Apple 框架、Python 和已安装的桌面客户端 CLI。可以只导入和导出。辅助程序在本机读取默认 Codex 配置，筛选外观字段。确认写入后它通过标准输入输出调用已安装的 CLI，该程序有自己的权限和网络行为。
+构建前请阅读 [Mac 构建说明](docs/MAC.zh-CN.md) 和代码。源码构建不需要安装器、提权、登录启动项或内置凭据。使用 Apple 框架、Python 和已安装的桌面客户端 CLI。可以只导入和导出。辅助程序在本机读取默认 Codex 配置，筛选外观字段。确认写入后它通过标准输入输出调用已安装的 CLI，该程序有自己的权限和网络行为。
 
 只在可信账户和安装环境中使用。辅助程序核对应用标识、目标路径、变更列表和配置版本。恢复文件包含外观参数，请妥善保存。失败或版本变化时需重新核对。遇到预期外的改动请停下，参阅 Mac 说明中的恢复和卸载步骤。
+
+## 信任边界
+
+请从本仓库核对版本和来源。第三方修改过的 HTML、代发的主题码、浏览器扩展或拥有同一系统账户的人都可能接触本地数据。请检查导入和再次分享的文本，只传必要的外观字段。不要在主题码里放入凭据。若凭据被公开，请立即撤销或轮换，在私密报告里只提供脱敏示例。离线使用仍需信任浏览器和本机环境。
+
+演示和离线构建只使用 Node.js、Python 标准库和本仓库资源，无需下载字体、模型或插件。在线访问由 GitHub 提供服务。可选 Mac 版的权限和依赖详见 [Mac 说明](docs/MAC.zh-CN.md)。它无法保护已被篡改的客户端或本机账户。
 
 ## 报告问题
 

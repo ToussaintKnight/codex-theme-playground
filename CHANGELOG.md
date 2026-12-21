@@ -1,5 +1,11 @@
 # Changes
 
+## v2.1.0
+
+- The first public release brings a [live comparison](https://toussaintknight.github.io/codex-theme-playground/) in English and Simplified Chinese. Switch palettes on a fixed diff and copy a code or a shareable link.
+- Every catalog entry now links to its light and dark previews. Both pages use the portable editor's encoder. The demo has no settings bridge, telemetry or draft storage.
+- Improved installation and recovery guidance in both languages. Existing v1 codes and local draft formats are unchanged.
+
 ## v2.0.1
 
 - A successful direct write or restore now explains how to quit and reopen Codex (ChatGPT desktop). The dialog stays on screen until dismissed. The tool never closes the client.

@@ -39,7 +39,8 @@ for(const [index,p] of palettes.entries()){
   for(const v of m.modes){
     const theme=m.palette(m.defaults(v),p), code=m.encode(theme);
     assert.deepEqual(m.decode(code),theme);
-    intro.push(v==='dark'?'**Dark · 深色**':'**Light · 浅色**','','```text',code,'```','');
+    const demo='https://toussaintknight.github.io/codex-theme-playground/#'+p.id+'-'+v;
+    intro.push((v==='dark'?'**Dark · 深色**':'**Light · 浅色**')+' · [Preview · 试色]('+demo+')','','```text',code,'```','');
   }
   intro.push('</details>','');
 }

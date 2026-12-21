@@ -10,7 +10,7 @@ name='Codex-Theme-Playground'
 dist=root/'dist'
 version=(root/'VERSION').read_text().strip()
 html=[dist/(name+suffix+'.html') for suffix in ('','.zh-CN')]
-for cmd in ([sys.executable,'-B','tools/portable.py'],['node','tests/model.cjs'],[sys.executable,'-B','tests/check.py']):
+for cmd in ([sys.executable,'-B','tools/portable.py'],['node','tests/model.cjs'],['node','tools/demo.cjs'],['node','tests/demo.cjs'],[sys.executable,'-B','tests/check.py']):
     subprocess.run(cmd,cwd=root,check=True)
 stamp=time.gmtime(int(git('show','-s','--format=%ct','HEAD')))[:6]
 archive=dist/(name+'-'+version+'.zip')

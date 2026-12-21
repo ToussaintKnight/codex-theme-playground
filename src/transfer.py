@@ -96,7 +96,7 @@ def batch(home,source,expected,changes):
     def timed(*_):raise Issue('客户端迟迟没有响应。请先核对设置，不要重复提交。')
     old=signal.signal(signal.SIGALRM,timed);signal.alarm(14)
     try:
-        rpc(1,'initialize',{'clientInfo':{'name':'codex_theme_playground','version':'2.0.1'}});rpc(None,'initialized',{})
+        rpc(1,'initialize',{'clientInfo':{'name':'codex_theme_playground','version':'2.1.0'}});rpc(None,'initialized',{})
         layers=rpc(2,'config/read',{'includeLayers':True})['layers']
         layer=next((l for l in layers if l['name']['type']=='user' and l['name'].get('file')==str(source)),None)
         require(layer and layer.get('version') and not layer.get('disabledReason'),'用户配置路径不一致，请使用 Import theme。')

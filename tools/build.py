@@ -32,7 +32,7 @@ def build(root,fixture=False,salt=''):
         shell('clang','-fobjc-arc','-framework','AppKit',base/'tools/icon.m','-o',tmp/'icon')
         shell(tmp/'icon',icons)
         shell('iconutil','-c','icns',icons,'-o',res/'Theme.icns')
-        info={'CFBundleIdentifier':ident(root,fixture),'CFBundleExecutable':'ThemeDesigner','CFBundleDisplayName':'Codex Theme Playground','CFBundleName':'Codex Theme Playground','CFBundleVersion':'201','CFBundleShortVersionString':'2.0.1','CFBundlePackageType':'APPL','CFBundleIconFile':'Theme','NSHighResolutionCapable':True,'NSPrincipalClass':'NSApplication','LSMinimumSystemVersion':'13.0','LSMultipleInstancesProhibited':True,'ThemeBuild':tag,'ThemeFixture':fixture}
+        info={'CFBundleIdentifier':ident(root,fixture),'CFBundleExecutable':'ThemeDesigner','CFBundleDisplayName':'Codex Theme Playground','CFBundleName':'Codex Theme Playground','CFBundleVersion':'210','CFBundleShortVersionString':'2.1.0','CFBundlePackageType':'APPL','CFBundleIconFile':'Theme','NSHighResolutionCapable':True,'NSPrincipalClass':'NSApplication','LSMinimumSystemVersion':'13.0','LSMultipleInstancesProhibited':True,'ThemeBuild':tag,'ThemeFixture':fixture}
         (mac.parent/'Info.plist').write_bytes(plistlib.dumps(info))
         shell('codesign','--force','-s','-',pkg)
         shell('codesign','--verify','--strict',pkg)

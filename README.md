@@ -1,14 +1,16 @@
 # Codex Theme Playground
 
-**Try 72 palettes on the same diff. Keep the one you can read.**
+**Same diff. Different light.** Try 72 palettes for Codex and ChatGPT desktop, then copy your pick into Appearance.
 
-An offline theme editor for Codex and ChatGPT desktop. Preview chat, code review and long-form text, then copy a `codex-theme-v1` string into Appearance. The portable edition is a single HTML file with no installer, server or API key.
+[**Try the live playground →**](https://toussaintknight.github.io/codex-theme-playground/)　[Rose & Iris · dark](https://toussaintknight.github.io/codex-theme-playground/#03-dark)　[Burgundy Parchment · light](https://toussaintknight.github.io/codex-theme-playground/#06-light)　[Bamboo Jade · dark](https://toussaintknight.github.io/codex-theme-playground/#05-dark)
 
-[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.html)　[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.0.1/Codex-Theme-Playground.zh-CN.html)　[**Browse 144 theme codes**](docs/PALETTES.md)　[中文说明](README.zh-CN.md)
+[**Download in English**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.1.0/Codex-Theme-Playground.html)　[**下载中文版**](https://github.com/ToussaintKnight/codex-theme-playground/releases/download/v2.1.0/Codex-Theme-Playground.zh-CN.html)　[**Browse 144 theme codes**](docs/PALETTES.md)　[中文说明](README.zh-CN.md)
 
-![Starting in Appearance, picking a palette, reviewing the same code in three color schemes and exporting a theme](docs/assets/preview.gif)
+[![Starting in Appearance, picking a palette, reviewing the same code in three color schemes and exporting a theme](docs/assets/preview.gif)](https://toussaintknight.github.io/codex-theme-playground/)
 
-[Still gallery](docs/assets/gallery.png) · [Light diff](docs/assets/light.png) · [Dark diff](docs/assets/dark.png) · [v2.0.1 downloads and checksums](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.0.1)
+[Still gallery](docs/assets/gallery.png) · [Light diff](docs/assets/light.png) · [Dark diff](docs/assets/dark.png) · [v2.1.0 downloads and checksums](https://github.com/ToussaintKnight/codex-theme-playground/releases/tag/v2.1.0)
+
+Use the arrow keys to compare colors, switch modes and copy a code or a link to your pick. For custom fonts, size, semantic colors or chat samples, open the offline HTML locally. No installer, server or API key required.
 
 ## Try one without downloading anything
 
@@ -44,7 +46,13 @@ python3 -B tools/portable.py
 node tests/model.cjs
 python3 -B tests/check.py
 node tools/gallery.cjs
+node tools/demo.cjs
+node tests/demo.cjs
 ```
+
+The live pages build into `dist/site/`. Both languages are checked against all 144 catalog codes. [Suggest a palette](https://github.com/ToussaintKnight/codex-theme-playground/issues/new?template=palette.md) and tell us which change it makes easier to spot. Use synthetic examples only.
+
+Available for personal use and evaluation. The author retains rights to the original work. No general open-source or redistribution license is granted.
 
 [Contribution guide](CONTRIBUTING.md) · [Optional macOS build and restore](docs/MAC.md) · [Security and privacy](SECURITY.md) · [Changes](CHANGELOG.md) · [Usage terms](LICENSE)
 

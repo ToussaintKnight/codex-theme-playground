@@ -19,6 +19,13 @@ for lang in "" ".zh-CN"; do
     "$tmp/view" "$PWD/dist/Codex-Theme-Playground$lang.html" "$PWD/tests/portable.js" "$tmp/offline$lang-$width" "$width" 755
   done
 done
+node tools/demo.cjs
+node tests/demo.cjs
+for page in index zh-CN; do
+  for width in 1250 390 320; do
+    "$tmp/view" "$PWD/dist/site/$page.html" "$PWD/tests/demo.js" "$tmp/demo-$page-$width" "$width" 844
+  done
+done
 python3 - "$tmp" <<'PY'
 from pathlib import Path
 import json,sys
@@ -43,4 +50,10 @@ for file in files:
     r=get(file)
     assert not r.get('fail') and not r['errors'] and r['copyable'] and r['railFit'],(file,r)
     print(file.name,'OK')
+files=list(d.glob('demo-*.json'))
+assert len(files)==6
+for file in files:
+    r=get(file)
+    assert not r['errors'] and not r['bridge'] and len(r['checks'])>=16,(file,r)
+    print(file.name,len(r['checks']),'demo checks')
 PY
