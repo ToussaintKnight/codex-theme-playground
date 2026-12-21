@@ -1,0 +1,37 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp src/transfer.py data/themes.json "$tmp/"
+python3 -B tests/transfer_test.py "$tmp" >"$tmp/config.json"
+python3 -B tests/runtime.py >"$tmp/runtime.json"
+clang -fobjc-arc -framework AppKit -framework WebKit tests/View.m -o "$tmp/view"
+python3 -B tools/web.py "$tmp/web"
+"$tmp/view" "$tmp/web/index.html" "$PWD/tests/interactions.js" "$tmp/desktop" 1280 790
+python3 -B tools/portable.py
+for lang in "" ".zh-CN"; do
+  for width in 1240 820 390; do
+    "$tmp/view" "$PWD/dist/Codex-Theme-Playground$lang.html" "$PWD/tests/portable.js" "$tmp/offline$lang-$width" "$width" 755
+  done
+done
+python3 - "$tmp" <<'PY'
+from pathlib import Path
+import json,sys
+d=Path(sys.argv[1])
+get=lambda name:json.loads((d/name).read_text())
+for name in ('config.json','runtime.json'):
+    result=get(name)
+    assert all(result.values()),result
+    print(name,len(result))
+for name in ('desktop-0.json','desktop-1.json'):
+    result=get(name)
+    assert result.get('checks') and not result['errors'] and not result.get('fail'),result
+    print(name,len(result['checks']))
+files=list(d.glob('offline*.json'))
+assert len(files)==6
+for file in files:
+    r=get(file)
+    assert not r.get('fail') and not r['errors'] and r['copyable'] and r['railFit'],(file,r)
+    print(file.name,'OK')
+PY

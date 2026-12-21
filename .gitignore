@@ -1,0 +1,17 @@
+.DS_Store
+*.app/
+.build/
+.active
+.previous
+.runtime.*
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.pem
+*.key
+*.sqlite*
+dist/
+coverage/
+Thumbs.db

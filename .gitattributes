@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+i18n/en.txt whitespace=-blank-at-eol
+docs/PALETTES.md linguist-generated=true
+docs/assets/palettes.svg linguist-generated=true

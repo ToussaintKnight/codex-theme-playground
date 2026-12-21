@@ -1,0 +1,32 @@
+/* Scoped controls only. The host owns disclosure, placement and theme tokens. */
+.fp-settings, .fp-settings * { box-sizing: border-box; }
+.fp-settings {
+  min-inline-size: 0;
+  width: 100%;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--fp-settings-border, #93a0a680);
+  border-radius: 12px;
+  background: var(--fp-settings-bg, transparent);
+  color: inherit;
+  font: inherit;
+}
+.fp-settings legend { padding-inline: 6px; font-weight: 600; font-size: .95em; }
+.fp-settings-intro, .fp-settings-status { margin: 0 0 15px; font-size: .8em; line-height: 1.5; }
+.fp-settings-row { margin-block-end: 15px; }
+.fp-settings-line { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+.fp-settings-line label { font-size: .86em; font-weight: 550; }
+.fp-settings output { font-size: .8em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.fp-settings input[type="range"] {
+  display: block; width: 100%; margin: 0; min-height: 28px;
+  accent-color: var(--fp-settings-accent, #567767); cursor: pointer;
+}
+.fp-settings small { display: block; margin-top: 3px; font-size: .73em; line-height: 1.5; }
+.fp-settings-colors { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.fp-settings input[type="color"] { width: 44px; height: 32px; padding: 2px; background: transparent; border: 1px solid currentColor; border-radius: 5px; cursor: pointer; }
+.fp-settings .fp-settings-swatch { width: 28px; height: 28px; padding: 0; border: 2px solid #ffffffd9; border-radius: 50%; cursor: pointer; }
+.fp-settings-swatch[aria-pressed="true"] { outline: 1px solid currentColor; outline-offset: 2px; }
+.fp-settings .fp-settings-reset { font: inherit; font-size: .82em; color: inherit; background: transparent; padding: 8px 12px; border: 1px solid currentColor; border-radius: 7px; cursor: pointer; }
+.fp-settings :is(input, button):focus-visible { outline: 2px solid var(--fp-settings-accent, currentColor); outline-offset: 3px; }
+.fp-settings-status { margin: 10px 0 0; overflow-wrap: anywhere; }
+.fp-settings-status[data-state="notice"] { font-weight: 600; }

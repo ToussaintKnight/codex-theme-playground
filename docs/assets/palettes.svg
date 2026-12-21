@@ -1,0 +1,363 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1908" width="1000" role="img" aria-label="Paired dark and light palettes">
+<style>text{font:500 15px Arial,sans-serif} .sample{font: bold 28px Georgia,serif} .idx{font:14px monospace}</style>
+<g transform="translate(5 5)"><title>01 Warm Paper</title>
+<rect width="240" height="96" rx="12" fill="#24211F"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F7F4ED"/>
+<text x="14" y="38" class="sample" fill="#D99A78">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#EDE5D8">01</text>
+<text x="168" y="38" class="sample" fill="#A65338">Aa</text><circle cx="220" cy="29" r="5" fill="#302B27"/>
+<text x="14" y="79" fill="#EDE5D8">Warm Paper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 5)"><title>02 Paper &amp; Olive</title>
+<rect width="240" height="96" rx="12" fill="#100F0F"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#FFFCF0"/>
+<text x="14" y="38" class="sample" fill="#A0AF54">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#CECDC3">02</text>
+<text x="168" y="38" class="sample" fill="#536907">Aa</text><circle cx="220" cy="29" r="5" fill="#100F0F"/>
+<text x="14" y="79" fill="#CECDC3">Paper &amp; Olive</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 5)"><title>03 Rose &amp; Iris</title>
+<rect width="240" height="96" rx="12" fill="#232136"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#FAF4ED"/>
+<text x="14" y="38" class="sample" fill="#C4A7E7">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0DEF4">03</text>
+<text x="168" y="38" class="sample" fill="#77549A">Aa</text><circle cx="220" cy="29" r="5" fill="#575279"/>
+<text x="14" y="79" fill="#E0DEF4">Rose &amp; Iris</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 5)"><title>04 Oxford Ink</title>
+<rect width="240" height="96" rx="12" fill="#18212D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F5F2"/>
+<text x="14" y="38" class="sample" fill="#92B4D4">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E4E9EE">04</text>
+<text x="168" y="38" class="sample" fill="#315B80">Aa</text><circle cx="220" cy="29" r="5" fill="#252D3A"/>
+<text x="14" y="79" fill="#E4E9EE">Oxford Ink</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 111)"><title>05 Bamboo Jade</title>
+<rect width="240" height="96" rx="12" fill="#19261F"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F3F5EE"/>
+<text x="14" y="38" class="sample" fill="#93BCA0">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DFE9DF">05</text>
+<text x="168" y="38" class="sample" fill="#386650">Aa</text><circle cx="220" cy="29" r="5" fill="#28362D"/>
+<text x="14" y="79" fill="#DFE9DF">Bamboo Jade</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 111)"><title>06 Burgundy Parchment</title>
+<rect width="240" height="96" rx="12" fill="#291F24"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F8F0E5"/>
+<text x="14" y="38" class="sample" fill="#D39BAB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#EEDFD7">06</text>
+<text x="168" y="38" class="sample" fill="#873C50">Aa</text><circle cx="220" cy="29" r="5" fill="#392C30"/>
+<text x="14" y="79" fill="#EEDFD7">Burgundy Parchment</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 111)"><title>07 Sun &amp; Deep Sea</title>
+<rect width="240" height="96" rx="12" fill="#002B36"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#FDF6E3"/>
+<text x="14" y="38" class="sample" fill="#69BBB5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#B8CFCC">07</text>
+<text x="168" y="38" class="sample" fill="#176D73">Aa</text><circle cx="220" cy="29" r="5" fill="#475B62"/>
+<text x="14" y="79" fill="#B8CFCC">Sun &amp; Deep Sea</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 111)"><title>08 Silver &amp; Graphite</title>
+<rect width="240" height="96" rx="12" fill="#202120"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F5F5F3"/>
+<text x="14" y="38" class="sample" fill="#B9C1B9">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E7E2">08</text>
+<text x="168" y="38" class="sample" fill="#575957">Aa</text><circle cx="220" cy="29" r="5" fill="#292A29"/>
+<text x="14" y="79" fill="#E7E7E2">Silver &amp; Graphite</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 217)"><title>09 Obsidian &amp; Gold</title>
+<rect width="240" height="96" rx="12" fill="#191916"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F1E6"/>
+<text x="14" y="38" class="sample" fill="#C7AA63">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#EEE4CC">09</text>
+<text x="168" y="38" class="sample" fill="#80601D">Aa</text><circle cx="220" cy="29" r="5" fill="#30291D"/>
+<text x="14" y="79" fill="#EEE4CC">Obsidian &amp; Gold</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 217)"><title>10 Midnight Nib</title>
+<rect width="240" height="96" rx="12" fill="#141D2B"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F2F3EF"/>
+<text x="14" y="38" class="sample" fill="#CDB477">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E5E6DE">10</text>
+<text x="168" y="38" class="sample" fill="#7B622A">Aa</text><circle cx="220" cy="29" r="5" fill="#202D3F"/>
+<text x="14" y="79" fill="#E5E6DE">Midnight Nib</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 217)"><title>11 Jade &amp; Brass</title>
+<rect width="240" height="96" rx="12" fill="#132820"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F1F3EA"/>
+<text x="14" y="38" class="sample" fill="#C2AB6C">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E4E9D9">11</text>
+<text x="168" y="38" class="sample" fill="#75602C">Aa</text><circle cx="220" cy="29" r="5" fill="#27372D"/>
+<text x="14" y="79" fill="#E4E9D9">Jade &amp; Brass</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 217)"><title>12 Oxblood &amp; Gilt</title>
+<rect width="240" height="96" rx="12" fill="#2B171E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6EFEB"/>
+<text x="14" y="38" class="sample" fill="#D0AB73">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#F0E2DA">12</text>
+<text x="168" y="38" class="sample" fill="#815C2E">Aa</text><circle cx="220" cy="29" r="5" fill="#3B262B"/>
+<text x="14" y="79" fill="#F0E2DA">Oxblood &amp; Gilt</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 323)"><title>13 Champagne Ivory</title>
+<rect width="240" height="96" rx="12" fill="#28251F"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#FAF7EF"/>
+<text x="14" y="38" class="sample" fill="#CCB589">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#F1EADC">13</text>
+<text x="168" y="38" class="sample" fill="#8A682D">Aa</text><circle cx="220" cy="29" r="5" fill="#3B342A"/>
+<text x="14" y="79" fill="#F1EADC">Champagne Ivory</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 323)"><title>14 Espresso Copper</title>
+<rect width="240" height="96" rx="12" fill="#2A211C"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F5EFE6"/>
+<text x="14" y="38" class="sample" fill="#D6A079">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#EFE0D1">14</text>
+<text x="168" y="38" class="sample" fill="#96592F">Aa</text><circle cx="220" cy="29" r="5" fill="#3C2C23"/>
+<text x="14" y="79" fill="#EFE0D1">Espresso Copper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 323)"><title>15 Graphite Platinum</title>
+<rect width="240" height="96" rx="12" fill="#1E2327"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F1F3F2"/>
+<text x="14" y="38" class="sample" fill="#AFC2CB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E7E9">15</text>
+<text x="168" y="38" class="sample" fill="#526D77">Aa</text><circle cx="220" cy="29" r="5" fill="#2D3335"/>
+<text x="14" y="79" fill="#E2E7E9">Graphite Platinum</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 323)"><title>16 Aubergine Rose Gold</title>
+<rect width="240" height="96" rx="12" fill="#291E2A"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F0F1"/>
+<text x="14" y="38" class="sample" fill="#D4A599">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#EEDFE8">16</text>
+<text x="168" y="38" class="sample" fill="#945A52">Aa</text><circle cx="220" cy="29" r="5" fill="#3F2D3B"/>
+<text x="14" y="79" fill="#EEDFE8">Aubergine Rose Gold</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 429)"><title>17 Sepia Manuscript</title>
+<rect width="240" height="96" rx="12" fill="#29251B"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4EBD8"/>
+<text x="14" y="38" class="sample" fill="#C3A374">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E8DBC1">17</text>
+<text x="168" y="38" class="sample" fill="#80603A">Aa</text><circle cx="220" cy="29" r="5" fill="#443324"/>
+<text x="14" y="79" fill="#E8DBC1">Sepia Manuscript</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 429)"><title>18 Petrol Palladium</title>
+<rect width="240" height="96" rx="12" fill="#152A2E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EEF3F1"/>
+<text x="14" y="38" class="sample" fill="#A8C5C2">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DEEBE7">18</text>
+<text x="168" y="38" class="sample" fill="#4D6D70">Aa</text><circle cx="220" cy="29" r="5" fill="#263A3C"/>
+<text x="14" y="79" fill="#DEEBE7">Petrol Palladium</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 429)"><title>19 Pewter Linen</title>
+<rect width="240" height="96" rx="12" fill="#262624"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F5F5F4"/>
+<text x="14" y="38" class="sample" fill="#B9B6B2">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E5E4E2">19</text>
+<text x="168" y="38" class="sample" fill="#5E5B55">Aa</text><circle cx="220" cy="29" r="5" fill="#252420"/>
+<text x="14" y="79" fill="#E5E4E2">Pewter Linen</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 429)"><title>20 Slate Etching</title>
+<rect width="240" height="96" rx="12" fill="#1B1C1D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F0F1F1"/>
+<text x="14" y="38" class="sample" fill="#B4B8BE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DFE1E4">20</text>
+<text x="168" y="38" class="sample" fill="#4D535B">Aa</text><circle cx="220" cy="29" r="5" fill="#212327"/>
+<text x="14" y="79" fill="#DFE1E4">Slate Etching</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 535)"><title>21 Carbon Silver</title>
+<rect width="240" height="96" rx="12" fill="#161718"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EEEFF0"/>
+<text x="14" y="38" class="sample" fill="#B5BBC2">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DEE0E3">21</text>
+<text x="168" y="38" class="sample" fill="#485058">Aa</text><circle cx="220" cy="29" r="5" fill="#212428"/>
+<text x="14" y="79" fill="#DEE0E3">Carbon Silver</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 535)"><title>22 Onyx Chrome</title>
+<rect width="240" height="96" rx="12" fill="#121315"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#ECEDEE"/>
+<text x="14" y="38" class="sample" fill="#B9BCC6">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DCDEE3">22</text>
+<text x="168" y="38" class="sample" fill="#444855">Aa</text><circle cx="220" cy="29" r="5" fill="#212329"/>
+<text x="14" y="79" fill="#DCDEE3">Onyx Chrome</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 535)"><title>23 Porcelain Clay</title>
+<rect width="240" height="96" rx="12" fill="#2D2928"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F7F6F6"/>
+<text x="14" y="38" class="sample" fill="#BBB0AA">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E4E2">23</text>
+<text x="168" y="38" class="sample" fill="#675851">Aa</text><circle cx="220" cy="29" r="5" fill="#26211F"/>
+<text x="14" y="79" fill="#E7E4E2">Porcelain Clay</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 535)"><title>24 Apricot Paper</title>
+<rect width="240" height="96" rx="12" fill="#292522"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F4F4"/>
+<text x="14" y="38" class="sample" fill="#C5B2A5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E3E0">24</text>
+<text x="168" y="38" class="sample" fill="#6E5545">Aa</text><circle cx="220" cy="29" r="5" fill="#28221E"/>
+<text x="14" y="79" fill="#E7E3E0">Apricot Paper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 641)"><title>25 Copperplate Ink</title>
+<rect width="240" height="96" rx="12" fill="#211A16"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F0EE"/>
+<text x="14" y="38" class="sample" fill="#D6B29C">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E9E0DA">25</text>
+<text x="168" y="38" class="sample" fill="#7A4B2E">Aa</text><circle cx="220" cy="29" r="5" fill="#2D221B"/>
+<text x="14" y="79" fill="#E9E0DA">Copperplate Ink</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 641)"><title>26 Burnished Sienna</title>
+<rect width="240" height="96" rx="12" fill="#1A110D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4EBE7"/>
+<text x="14" y="38" class="sample" fill="#E5B399">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7DDD8">26</text>
+<text x="168" y="38" class="sample" fill="#7E3C1B">Aa</text><circle cx="220" cy="29" r="5" fill="#2F221B"/>
+<text x="14" y="79" fill="#E7DDD8">Burnished Sienna</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 641)"><title>27 Champagne Linen</title>
+<rect width="240" height="96" rx="12" fill="#292722"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F5F4"/>
+<text x="14" y="38" class="sample" fill="#C5BDA5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E5E0">27</text>
+<text x="168" y="38" class="sample" fill="#6E6445">Aa</text><circle cx="220" cy="29" r="5" fill="#28261E"/>
+<text x="14" y="79" fill="#E7E5E0">Champagne Linen</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 641)"><title>28 Brushed Brass</title>
+<rect width="240" height="96" rx="12" fill="#211F16"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F2EE"/>
+<text x="14" y="38" class="sample" fill="#D6C79C">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E9E5DA">28</text>
+<text x="168" y="38" class="sample" fill="#7A672E">Aa</text><circle cx="220" cy="29" r="5" fill="#2D281B"/>
+<text x="14" y="79" fill="#E9E5DA">Brushed Brass</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 747)"><title>29 Black Gold</title>
+<rect width="240" height="96" rx="12" fill="#1A160D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F0E7"/>
+<text x="14" y="38" class="sample" fill="#E5CE99">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E2D8">29</text>
+<text x="168" y="38" class="sample" fill="#7E601B">Aa</text><circle cx="220" cy="29" r="5" fill="#2F291B"/>
+<text x="14" y="79" fill="#E7E2D8">Black Gold</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 747)"><title>30 Limestone Olive</title>
+<rect width="240" height="96" rx="12" fill="#2C2D28"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F7F6"/>
+<text x="14" y="38" class="sample" fill="#B8BBAA">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E6E7E2">30</text>
+<text x="168" y="38" class="sample" fill="#636751">Aa</text><circle cx="220" cy="29" r="5" fill="#25261F"/>
+<text x="14" y="79" fill="#E6E7E2">Limestone Olive</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 747)"><title>31 Sage Parchment</title>
+<rect width="240" height="96" rx="12" fill="#272922"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F5F6F4"/>
+<text x="14" y="38" class="sample" fill="#BDC5A5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E5E7E0">31</text>
+<text x="168" y="38" class="sample" fill="#646E45">Aa</text><circle cx="220" cy="29" r="5" fill="#26281E"/>
+<text x="14" y="79" fill="#E5E7E0">Sage Parchment</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 747)"><title>32 Olive Etching</title>
+<rect width="240" height="96" rx="12" fill="#23251C"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F3F4F0"/>
+<text x="14" y="38" class="sample" fill="#C6CEA1">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E6E8DD">32</text>
+<text x="168" y="38" class="sample" fill="#677138">Aa</text><circle cx="220" cy="29" r="5" fill="#282A1D"/>
+<text x="14" y="79" fill="#E6E8DD">Olive Etching</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 853)"><title>33 Moss &amp; Bronze</title>
+<rect width="240" height="96" rx="12" fill="#1F2116"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F2F4EE"/>
+<text x="14" y="38" class="sample" fill="#C9D69C">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E5E9DA">33</text>
+<text x="168" y="38" class="sample" fill="#64732C">Aa</text><circle cx="220" cy="29" r="5" fill="#292D1B"/>
+<text x="14" y="79" fill="#E5E9DA">Moss &amp; Bronze</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 853)"><title>34 Verdant Brass</title>
+<rect width="240" height="96" rx="12" fill="#1B1E11"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F2F3EB"/>
+<text x="14" y="38" class="sample" fill="#D0DE99">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E5E8D9">34</text>
+<text x="168" y="38" class="sample" fill="#627320">Aa</text><circle cx="220" cy="29" r="5" fill="#2A2E1B"/>
+<text x="14" y="79" fill="#E5E8D9">Verdant Brass</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 853)"><title>35 Celadon Chalk</title>
+<rect width="240" height="96" rx="12" fill="#282D29"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F7F6"/>
+<text x="14" y="38" class="sample" fill="#AABBAD">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E7E3">35</text>
+<text x="168" y="38" class="sample" fill="#516755">Aa</text><circle cx="220" cy="29" r="5" fill="#1F2620"/>
+<text x="14" y="79" fill="#E2E7E3">Celadon Chalk</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 853)"><title>36 Fern Linen</title>
+<rect width="240" height="96" rx="12" fill="#222923"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F6F4"/>
+<text x="14" y="38" class="sample" fill="#A5C5AD">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0E7E2">36</text>
+<text x="168" y="38" class="sample" fill="#456E4F">Aa</text><circle cx="220" cy="29" r="5" fill="#1E2820"/>
+<text x="14" y="79" fill="#E0E7E2">Fern Linen</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 959)"><title>37 Garden Ink</title>
+<rect width="240" height="96" rx="12" fill="#1C251E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F0F4F1"/>
+<text x="14" y="38" class="sample" fill="#A1CEAA">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DDE8DF">37</text>
+<text x="168" y="38" class="sample" fill="#397445">Aa</text><circle cx="220" cy="29" r="5" fill="#1D2A1F"/>
+<text x="14" y="79" fill="#DDE8DF">Garden Ink</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 959)"><title>38 Emerald Steel</title>
+<rect width="240" height="96" rx="12" fill="#111E14"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EBF3EC"/>
+<text x="14" y="38" class="sample" fill="#99DEA8">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D9E8DC">38</text>
+<text x="168" y="38" class="sample" fill="#227A35">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2E1F"/>
+<text x="14" y="79" fill="#D9E8DC">Emerald Steel</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 959)"><title>39 Forest Lacquer</title>
+<rect width="240" height="96" rx="12" fill="#0D1A0F"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#E7F4E9"/>
+<text x="14" y="38" class="sample" fill="#99E5A7">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D8E7DB">39</text>
+<text x="168" y="38" class="sample" fill="#1A7B2C">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2F1F"/>
+<text x="14" y="79" fill="#D8E7DB">Forest Lacquer</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 959)"><title>40 Jade Mist</title>
+<rect width="240" height="96" rx="12" fill="#282D2B"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F7F6"/>
+<text x="14" y="38" class="sample" fill="#AABBB5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E7E5">40</text>
+<text x="168" y="38" class="sample" fill="#51675F">Aa</text><circle cx="220" cy="29" r="5" fill="#1F2623"/>
+<text x="14" y="79" fill="#E2E7E5">Jade Mist</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1065)"><title>41 Sea Glass</title>
+<rect width="240" height="96" rx="12" fill="#222927"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F6F5"/>
+<text x="14" y="38" class="sample" fill="#A5C5BB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0E7E5">41</text>
+<text x="168" y="38" class="sample" fill="#456E61">Aa</text><circle cx="220" cy="29" r="5" fill="#1E2825"/>
+<text x="14" y="79" fill="#E0E7E5">Sea Glass</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1065)"><title>42 Viridian Ledger</title>
+<rect width="240" height="96" rx="12" fill="#1C2522"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F0F4F3"/>
+<text x="14" y="38" class="sample" fill="#A1CEBE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DDE8E4">42</text>
+<text x="168" y="38" class="sample" fill="#397460">Aa</text><circle cx="220" cy="29" r="5" fill="#1D2A25"/>
+<text x="14" y="79" fill="#DDE8E4">Viridian Ledger</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1065)"><title>43 Malachite Silver</title>
+<rect width="240" height="96" rx="12" fill="#111E19"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EBF3F0"/>
+<text x="14" y="38" class="sample" fill="#99DEC7">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D9E8E3">43</text>
+<text x="168" y="38" class="sample" fill="#22795C">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2E28"/>
+<text x="14" y="79" fill="#D9E8E3">Malachite Silver</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1065)"><title>44 Imperial Jade</title>
+<rect width="240" height="96" rx="12" fill="#0D1A15"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#E7F4EF"/>
+<text x="14" y="38" class="sample" fill="#99E5C9">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D8E7E1">44</text>
+<text x="168" y="38" class="sample" fill="#1A7956">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2F28"/>
+<text x="14" y="79" fill="#D8E7E1">Imperial Jade</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1171)"><title>45 Porcelain Tide</title>
+<rect width="240" height="96" rx="12" fill="#282C2D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F7F7"/>
+<text x="14" y="38" class="sample" fill="#AABABB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E7E7">45</text>
+<text x="168" y="38" class="sample" fill="#516567">Aa</text><circle cx="220" cy="29" r="5" fill="#1F2526"/>
+<text x="14" y="79" fill="#E2E7E7">Porcelain Tide</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1171)"><title>46 Teal Etching</title>
+<rect width="240" height="96" rx="12" fill="#1C2425"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F0F4F4"/>
+<text x="14" y="38" class="sample" fill="#A1C9CE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DDE7E8">46</text>
+<text x="168" y="38" class="sample" fill="#396E74">Aa</text><circle cx="220" cy="29" r="5" fill="#1D292A"/>
+<text x="14" y="79" fill="#DDE7E8">Teal Etching</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1171)"><title>47 Peacock Nickel</title>
+<rect width="240" height="96" rx="12" fill="#162021"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EEF3F4"/>
+<text x="14" y="38" class="sample" fill="#9CCED6">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DAE7E9">47</text>
+<text x="168" y="38" class="sample" fill="#2E707A">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2B2D"/>
+<text x="14" y="79" fill="#DAE7E9">Peacock Nickel</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1171)"><title>48 Abyssal Alloy</title>
+<rect width="240" height="96" rx="12" fill="#111C1E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EBF2F3"/>
+<text x="14" y="38" class="sample" fill="#99D6DE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D9E6E8">48</text>
+<text x="168" y="38" class="sample" fill="#23737D">Aa</text><circle cx="220" cy="29" r="5" fill="#1B2C2E"/>
+<text x="14" y="79" fill="#D9E6E8">Abyssal Alloy</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1277)"><title>49 Blue Chalk</title>
+<rect width="240" height="96" rx="12" fill="#282A2D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F6F7"/>
+<text x="14" y="38" class="sample" fill="#AAB2BB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E4E7">49</text>
+<text x="168" y="38" class="sample" fill="#515B67">Aa</text><circle cx="220" cy="29" r="5" fill="#1F2226"/>
+<text x="14" y="79" fill="#E2E4E7">Blue Chalk</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1277)"><title>50 Harbor Paper</title>
+<rect width="240" height="96" rx="12" fill="#222529"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F4F6"/>
+<text x="14" y="38" class="sample" fill="#A5B2C5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0E3E7">50</text>
+<text x="168" y="38" class="sample" fill="#45566E">Aa</text><circle cx="220" cy="29" r="5" fill="#1E2228"/>
+<text x="14" y="79" fill="#E0E3E7">Harbor Paper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1277)"><title>51 Cobalt Steel</title>
+<rect width="240" height="96" rx="12" fill="#161B21"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EEF0F4"/>
+<text x="14" y="38" class="sample" fill="#9CB5D6">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DAE0E9">51</text>
+<text x="168" y="38" class="sample" fill="#2E4F7A">Aa</text><circle cx="220" cy="29" r="5" fill="#1B232D"/>
+<text x="14" y="79" fill="#DAE0E9">Cobalt Steel</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1277)"><title>52 Prussian Lacquer</title>
+<rect width="240" height="96" rx="12" fill="#0D131A"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#E7EDF4"/>
+<text x="14" y="38" class="sample" fill="#99BEE5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D8DFE7">52</text>
+<text x="168" y="38" class="sample" fill="#1B4B7E">Aa</text><circle cx="220" cy="29" r="5" fill="#1B252F"/>
+<text x="14" y="79" fill="#D8DFE7">Prussian Lacquer</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1383)"><title>53 Indigo Haze</title>
+<rect width="240" height="96" rx="12" fill="#28282D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F6F7"/>
+<text x="14" y="38" class="sample" fill="#AAAABB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2E2E7">53</text>
+<text x="168" y="38" class="sample" fill="#515167">Aa</text><circle cx="220" cy="29" r="5" fill="#1F1F26"/>
+<text x="14" y="79" fill="#E2E2E7">Indigo Haze</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1383)"><title>54 Periwinkle Paper</title>
+<rect width="240" height="96" rx="12" fill="#222229"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F4F6"/>
+<text x="14" y="38" class="sample" fill="#A7A5C5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0E0E7">54</text>
+<text x="168" y="38" class="sample" fill="#47456E">Aa</text><circle cx="220" cy="29" r="5" fill="#1F1E28"/>
+<text x="14" y="79" fill="#E0E0E7">Periwinkle Paper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1383)"><title>55 Dusk Ledger</title>
+<rect width="240" height="96" rx="12" fill="#1C1C25"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F0F0F4"/>
+<text x="14" y="38" class="sample" fill="#A2A1CE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DDDDE8">55</text>
+<text x="168" y="38" class="sample" fill="#3A3974">Aa</text><circle cx="220" cy="29" r="5" fill="#1D1D2A"/>
+<text x="14" y="79" fill="#DDDDE8">Dusk Ledger</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1383)"><title>56 Ultramarine Ink</title>
+<rect width="240" height="96" rx="12" fill="#171621"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EEEEF4"/>
+<text x="14" y="38" class="sample" fill="#9F9CD6">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DBDAE9">56</text>
+<text x="168" y="38" class="sample" fill="#322E7A">Aa</text><circle cx="220" cy="29" r="5" fill="#1C1B2D"/>
+<text x="14" y="79" fill="#DBDAE9">Ultramarine Ink</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1489)"><title>57 Sapphire Alloy</title>
+<rect width="240" height="96" rx="12" fill="#11111E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EBEBF3"/>
+<text x="14" y="38" class="sample" fill="#9B99DE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DAD9E8">57</text>
+<text x="168" y="38" class="sample" fill="#26237D">Aa</text><circle cx="220" cy="29" r="5" fill="#1C1B2E"/>
+<text x="14" y="79" fill="#DAD9E8">Sapphire Alloy</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1489)"><title>58 Midnight Indigo</title>
+<rect width="240" height="96" rx="12" fill="#0D0D1A"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#E7E7F4"/>
+<text x="14" y="38" class="sample" fill="#9999E5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#D8D8E7">58</text>
+<text x="168" y="38" class="sample" fill="#1B1B7E">Aa</text><circle cx="220" cy="29" r="5" fill="#1B1B2F"/>
+<text x="14" y="79" fill="#D8D8E7">Midnight Indigo</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1489)"><title>59 Lavender Chalk</title>
+<rect width="240" height="96" rx="12" fill="#2A282D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F6F7"/>
+<text x="14" y="38" class="sample" fill="#B2AABB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E4E2E7">59</text>
+<text x="168" y="38" class="sample" fill="#5B5167">Aa</text><circle cx="220" cy="29" r="5" fill="#221F26"/>
+<text x="14" y="79" fill="#E4E2E7">Lavender Chalk</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1489)"><title>60 Lilac Linen</title>
+<rect width="240" height="96" rx="12" fill="#252229"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F5F4F6"/>
+<text x="14" y="38" class="sample" fill="#B6A5C5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E4E0E7">60</text>
+<text x="168" y="38" class="sample" fill="#5B456E">Aa</text><circle cx="220" cy="29" r="5" fill="#231E28"/>
+<text x="14" y="79" fill="#E4E0E7">Lilac Linen</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1595)"><title>61 Amethyst Silver</title>
+<rect width="240" height="96" rx="12" fill="#1C1621"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F1EEF4"/>
+<text x="14" y="38" class="sample" fill="#BA9CD6">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E2DAE9">61</text>
+<text x="168" y="38" class="sample" fill="#552E7A">Aa</text><circle cx="220" cy="29" r="5" fill="#241B2D"/>
+<text x="14" y="79" fill="#E2DAE9">Amethyst Silver</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1595)"><title>62 Violet Titanium</title>
+<rect width="240" height="96" rx="12" fill="#17111E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EFEBF3"/>
+<text x="14" y="38" class="sample" fill="#BB99DE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E0D9E8">62</text>
+<text x="168" y="38" class="sample" fill="#50237D">Aa</text><circle cx="220" cy="29" r="5" fill="#241B2E"/>
+<text x="14" y="79" fill="#E0D9E8">Violet Titanium</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1595)"><title>63 Royal Iris</title>
+<rect width="240" height="96" rx="12" fill="#130D1A"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#EDE7F4"/>
+<text x="14" y="38" class="sample" fill="#BD99E5">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#DFD8E7">63</text>
+<text x="168" y="38" class="sample" fill="#491B7E">Aa</text><circle cx="220" cy="29" r="5" fill="#241B2F"/>
+<text x="14" y="79" fill="#DFD8E7">Royal Iris</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1595)"><title>64 Mauve Porcelain</title>
+<rect width="240" height="96" rx="12" fill="#2D282D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F7F6F7"/>
+<text x="14" y="38" class="sample" fill="#BBAABB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E2E7">64</text>
+<text x="168" y="38" class="sample" fill="#675166">Aa</text><circle cx="220" cy="29" r="5" fill="#261F26"/>
+<text x="14" y="79" fill="#E7E2E7">Mauve Porcelain</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1701)"><title>65 Orchid Paper</title>
+<rect width="240" height="96" rx="12" fill="#292228"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F6F4F5"/>
+<text x="14" y="38" class="sample" fill="#C5A5C2">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E0E7">65</text>
+<text x="168" y="38" class="sample" fill="#6E456A">Aa</text><circle cx="220" cy="29" r="5" fill="#281E27"/>
+<text x="14" y="79" fill="#E7E0E7">Orchid Paper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1701)"><title>66 Plum Enamel</title>
+<rect width="240" height="96" rx="12" fill="#211621"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4EEF3"/>
+<text x="14" y="38" class="sample" fill="#D69CD2">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E9DAE8">66</text>
+<text x="168" y="38" class="sample" fill="#7A2E75">Aa</text><circle cx="220" cy="29" r="5" fill="#2D1B2C"/>
+<text x="14" y="79" fill="#E9DAE8">Plum Enamel</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1701)"><title>67 Mulberry Palladium</title>
+<rect width="240" height="96" rx="12" fill="#1E111D"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F3EBF3"/>
+<text x="14" y="38" class="sample" fill="#DE99DB">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E8D9E7">67</text>
+<text x="168" y="38" class="sample" fill="#7D2379">Aa</text><circle cx="220" cy="29" r="5" fill="#2E1B2D"/>
+<text x="14" y="79" fill="#E8D9E7">Mulberry Palladium</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1701)"><title>68 Blackcurrant Lacquer</title>
+<rect width="240" height="96" rx="12" fill="#1A0D1A"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4E7F3"/>
+<text x="14" y="38" class="sample" fill="#E599E4">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7D8E7">68</text>
+<text x="168" y="38" class="sample" fill="#7E1B7D">Aa</text><circle cx="220" cy="29" r="5" fill="#2F1B2E"/>
+<text x="14" y="79" fill="#E7D8E7">Blackcurrant Lacquer</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(5 1807)"><title>69 Blush Chalk</title>
+<rect width="240" height="96" rx="12" fill="#2D2829"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F7F6F6"/>
+<text x="14" y="38" class="sample" fill="#BBAAAE">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7E2E3">69</text>
+<text x="168" y="38" class="sample" fill="#675156">Aa</text><circle cx="220" cy="29" r="5" fill="#261F21"/>
+<text x="14" y="79" fill="#E7E2E3">Blush Chalk</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(255 1807)"><title>70 Rosewood Ink</title>
+<rect width="240" height="96" rx="12" fill="#251C1E"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4F0F1"/>
+<text x="14" y="38" class="sample" fill="#CEA1AC">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E8DDE0">70</text>
+<text x="168" y="38" class="sample" fill="#743947">Aa</text><circle cx="220" cy="29" r="5" fill="#2A1D20"/>
+<text x="14" y="79" fill="#E8DDE0">Rosewood Ink</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(505 1807)"><title>71 Garnet Copper</title>
+<rect width="240" height="96" rx="12" fill="#1E1114"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F3EBEC"/>
+<text x="14" y="38" class="sample" fill="#DE99A8">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E8D9DC">71</text>
+<text x="168" y="38" class="sample" fill="#7D2337">Aa</text><circle cx="220" cy="29" r="5" fill="#2E1B1F"/>
+<text x="14" y="79" fill="#E8D9DC">Garnet Copper</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+<g transform="translate(755 1807)"><title>72 Crimson Lacquer</title>
+<rect width="240" height="96" rx="12" fill="#1A0D10"/><path d="M152 0h76q12 0 12 12v43h-88z" fill="#F4E7EA"/>
+<text x="14" y="38" class="sample" fill="#E599AC">Aa</text><text x="134" y="34" text-anchor="end" class="idx" fill="#E7D8DC">72</text>
+<text x="168" y="38" class="sample" fill="#7E1B34">Aa</text><circle cx="220" cy="29" r="5" fill="#2F1B20"/>
+<text x="14" y="79" fill="#E7D8DC">Crimson Lacquer</text><rect width="239" height="95" x=".5" y=".5" rx="12" stroke="#888" stroke-opacity=".25" fill="none"/></g>
+</svg>

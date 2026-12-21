@@ -1,0 +1,190 @@
+打开 72 套配色|Browse 72 palettes
+随机试一套配色|Shuffle palettes
+我的方案与历史|Saved themes and history
+收藏方案|Save theme
+撤销|Undo
+重做|Redo
+按住对比初始样式|Hold to compare
+按住看原样|Hold to compare
+纯净预览|Focus mode
+恢复截图初始方案|Reset to the starter theme
+预览对话|Preview
+导出主题|Export theme
+退出纯净预览|Exit focus
+显示工具|Show controls
+关闭|Close
+调整 |Edit 
+导入到模拟器|Preview from code
+复制主题码|Copy theme code
+预览图标|Preview icon
+模拟器工具 · 独立调节语义色与侧栏材质|Playground · Semantic colors and sidebar finish
+新增行和代码字符串|New lines and strings
+删除行|Removed lines in a diff
+技能名与关键字|Skill names and keywords
+侧栏材质|Sidebar finish
+本地预览 · 主题码只携带半透明开关|Preview only. Only the translucent switch is exported.
+玻璃外观|Glass finish
+输入、隐私遮罩、页面宽度与 Dock 图标仅在样例中演示。请勿输入敏感资料。|Typing options, masking, page width and Dock icons are illustrative. Keep real secrets out of samples.
+强调色|Accent
+背景|Surface
+文字颜色|Text color
+字体|Font
+字号|Size
+字形|Face
+透明侧栏|Translucent
+对比度|Contrast
+增删色|Diff colors
+语义色|Semantic colors
+没有匹配项 · 试试 font 或 contrast|No matches. Try font or contrast.
+强调|Accent
+文字|Text
+界面|UI
+正文|Body
+代码|Code
+清空搜索|Clear search
+试读一段中英对话|Check the typography
+复制示例代码|Copy sample code
+光线笔记|Field notes
+一扇朝北的窗|A north-facing window
+清晨的光从窗纱间漏下来。木桌边缘投下一条很轻的影子，昨日读了一半的书，还摊在那一页。|Morning light passes through the linen. A small shadow falls across the oak table. Yesterday’s book lies open to the very same page.
+试读时，先看一整行文字，再停在 |First read a whole line, then pause on the
+粗体|bold
+ 与 | and
+斜体之间|italic
+。一行能放多少字，决定了视线多久需要返回左边。|. Line length determines how often your eyes travel back across the page.
+在下方试写一段话，检查气泡与输入框的效果。|Write something below to compare both sides of a conversation.
+帮我看看这套颜色在长对话里的效果。|How does this theme look in a long conversation?
+先看一段正文|Start with a paragraph
+夜深了，窗外还有一点风。换一套配色，看看能否轻松分清正文、次要说明和 |It is late, and the room is quiet. Change the palette and see if your eyes can still tell regular text from secondary notes and
+高亮文字|links
+。在小字号下也试试 |. At smaller sizes, compare
+加粗|bold
+ 和 | and
+代码审阅|Code review
+对话|Chat
+页面|Pages
+试写内容|Type a sample
+新建试写|New sample
+预览消息|Preview message
+仅在本机试排 · 用同一段话对比双方文字 · 切换场景保留本次输入|Offline preview · Your sample appears on both sides of the conversation
+请粘贴完整的单份主题码。|Paste one complete theme code.
+主题需要指定 dark 或 light。|A theme needs a dark or light variant.
+此模式没有对应的代码主题，请从相同模式重新复制。|Choose a code theme supported in this mode.
+缺少 theme、字体或语义色。|Missing theme, fonts or semantic colors.
+未知的强调色来源。|Unknown accent source.
+ 必须是 # 加六位色值。| must be a six-digit hex color.
+对比度必须是 0 到 100 的整数。|Contrast must be an integer from 0 to 100.
+缺少不透明度开关。|Missing opaqueWindows.
+请检查 |Check 
+ 字体。| font.
+ 字形。| face.
+需要 codex-theme-v1: 主题码，或包含完整主题的 JSON。|Paste a codex-theme-v1: string or a complete JSON object.
+主题码不完整或格式错误，原方案未改动。|Invalid theme. Your draft is unchanged.
+该预设不支持当前模式|Preset unavailable for this mode
+复制后在客户端设置里打开 Appearance，选择 |In desktop settings, open Appearance and choose 
+。点击 Theme 行的向下箭头，粘贴后选择 Import theme。|. Click the down arrow next to Theme, paste the code and choose Import theme.
+返回预览|Keep editing
+字号和玻璃细调不随主题码导入。请先保存旧主题码，以便恢复。|Text sizes and glass settings stay here. Keep your original code for rollback.
+未能读取上次草稿，已打开截图方案。|Unable to reload your draft. Starting fresh.
+本地保存失败，请先复制主题码。|Storage unavailable. Copy the theme code first.
+请检查输入值。|Check the input.
+已撤销|Undid
+已重做|Redid
+自选配色|Custom
+看看现在的效果|Try a new palette
+一页微光|First light
+返回设置|Settings
+正在看原样|Original
+我的方案|My themes
+移除|Remove
+收藏当前方案|Save current
+收藏|Saved
+历史|History
+还没有记录。调好后按 ⌘S 收藏，深色和浅色会一起保存。|Press ⌘S to save both variants together.
+把当前方案设为对比原样|Use current as baseline
+恢复截图配色|Reset to starter
+同时保存深色、浅色、字号和预览选项。最多 36 份，保存在本机。|Save both modes, text sizes and preview options. Up to 36 local slots.
+配色库|Palette library
+深色|Dark
+浅色|Light
+客户端预设|Desktop presets
+套配色|palettes
+仅代码主题|Code theme only
+选用对应模式的预设，联动预设指定的颜色、字体和侧栏。|Presets can change colors, fonts and the sidebar in this mode.
+仅更换三种主色。保留字体、对比度和代码主题。|Swap three colors. Keep your fonts, contrast and code theme.
+只更换导出码的 codeThemeId，保留已调好的其他设置。语法预览使用当前语义色。|Change only the code theme ID. Syntax samples use your semantic colors.
+搜索编号或名称|Search names or numbers
+随机试试|Shuffle
+没有匹配的方案|No matching themes.
+搜索字体|Search font names
+中文|CJK
+等宽|Mono
+字里行间|Aa 0123
+试写样本|Sample text
+以本机可用字形显示，缺字可能由系统字体补齐。|Uses available fonts. Missing faces and glyphs may fall back.
+没有匹配字体|No matching fonts
+方向键调饱和度与明度|Use arrow keys for saturation and brightness
+色相|Hue
+取消|Cancel
+完成|Done
+六位色值|6 digits
+粘贴主题码只替换对应模式，保留另一模式与字号。|Paste a code to load one variant. The other variant and text sizes stay intact.
+在模拟器中试用|Try theme
+已导入模拟器|Imported to preview
+导入|Import
+请先打开|First enable
+系统启用了降低透明度，当前使用实底。|Reduced transparency is enabled on this device.
+临时放入有纹理的模拟背景以便检查磨砂。细调保存在本机，ChatGPT 只接收透明开关。|A temporary pattern shows the blur. Only the transparency toggle travels with the theme.
+不透明|Opaque
+半透明|Translucent
+侧栏| sidebar
+文本对比|Text contrast
+主题码。请在相同模式的 Theme 行导入。|theme code. Import in the matching Theme row.
+已复制示例代码|Sample copied
+已复制|Copied
+请按 ⌘C 复制，再到 ChatGPT 设置 → Appearance 导入。|Use ⌘C or Ctrl+C, then import under Settings → Appearance.
+已恢复截图方案|Starter restored
+恢复截图方案|Starter theme
+可撤销|Undo available
+恢复默认|Reset
+颜色模式|Mode
+图标预览|Icon preview
+仅预览图标样式，系统 Dock 不会改变。|Preview only. Your Dock icon will stay the same.
+此处仅模拟外观，不会修改数据与隐私设置。|This demo cannot change privacy settings.
+配色|Palette
+选择基础色或自定色值。保存为自定义色，不改账户强调色偏好。|Pick a custom accent to include in your theme code.
+请填写名称。|Enter a name.
+收藏已满，请先移除一份。|Remove a saved theme to free a slot.
+已收藏|Saved
+确认移除|Confirm
+已设为对比原样。|New baseline saved.
+取回方案|Recall
+玻璃底色|Tint
+只改变玻璃薄膜的颜色。|Only affects the sidebar film.
+透明度|Transparency
+0% 雾面最浓 · 100% 玻璃隐去；前景保持清晰。|Move right for a clearer background.
+雾化程度|Blur
+向右拖，让玻璃背后的文字和硬边逐渐化开。|Soften the edges of shapes behind the sidebar.
+颗粒强度|Grain
+0 为无颗粒；向右增加表面微砂。|Set to zero for a smooth surface.
+颗粒粗细|Grain size
+从细微砂到较粗颗粒；颗粒强度为 0 时无可见变化。|Only visible when grain is enabled.
+表面高光|Highlight
+调整柔和反光与边缘亮度。|Controls reflections and edge brightness.
+调整后自动保存|Autosave on
+已恢复本机玻璃设置|Local finish restored
+保存记录无法读取，已用初始设置；调整后重新保存。|Storage unreadable. Using defaults.
+仅本次预览：本机保存当前不可用。|Storage unavailable. Changes are temporary.
+即时预览，自动保存。文字和控件保持清晰。|Live preview with autosave.
+已保存在本机|Saved locally
+仅本次预览：无法保存，重开可能丢失。|Unable to save. Changes are temporary.
+预览中|Previewing
+深烟灰|Smoke
+浅暖雾绿|Sage
+冷雾灰蓝|Slate
+恢复玻璃默认|Reset glass
+主题|theme
+
+撤销「|Before “
+」前|”
+0% 雾面最浓|0% diffuse

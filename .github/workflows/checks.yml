@@ -1,0 +1,24 @@
+name: Check offline builds
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Build both HTML files and verify their scripts
+        run: |
+          python3 -B tools/portable.py
+          node tests/model.cjs
+          python3 -B tests/check.py
+      - name: Check the palette catalog
+        run: |
+          node tools/gallery.cjs
+          git diff --exit-code -- docs/PALETTES.md docs/assets/palettes.svg

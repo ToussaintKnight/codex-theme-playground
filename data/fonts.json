@@ -1,0 +1,956 @@
+{
+ "Arial": [
+  [
+   "Regular",
+   "Arial",
+   "ArialMT",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Arial Italic",
+   "Arial-ItalicMT",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Arial Bold",
+   "Arial-BoldMT",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Arial Bold Italic",
+   "Arial-BoldItalicMT",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Georgia": [
+  [
+   "Regular",
+   "Georgia",
+   "Georgia",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Georgia Italic",
+   "Georgia-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Georgia Bold",
+   "Georgia-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Georgia Bold Italic",
+   "Georgia-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Times New Roman": [
+  [
+   "Regular",
+   "Times New Roman",
+   "TimesNewRomanPSMT",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Times New Roman Italic",
+   "TimesNewRomanPS-ItalicMT",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Times New Roman Bold",
+   "TimesNewRomanPS-BoldMT",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Times New Roman Bold Italic",
+   "TimesNewRomanPS-BoldItalicMT",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Palatino": [
+  [
+   "Regular",
+   "Palatino",
+   "Palatino-Roman",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Palatino Italic",
+   "Palatino-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Palatino Bold",
+   "Palatino-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Palatino Bold Italic",
+   "Palatino-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Baskerville": [
+  [
+   "Regular",
+   "Baskerville",
+   "Baskerville",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Baskerville Italic",
+   "Baskerville-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "SemiBold",
+   "Baskerville SemiBold",
+   "Baskerville-SemiBold",
+   8,
+   0,
+   0,
+   0
+  ],
+  [
+   "SemiBold Italic",
+   "Baskerville SemiBold Italic",
+   "Baskerville-SemiBoldItalic",
+   8,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Baskerville Bold",
+   "Baskerville-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Baskerville Bold Italic",
+   "Baskerville-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Verdana": [
+  [
+   "Regular",
+   "Verdana",
+   "Verdana",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Verdana Italic",
+   "Verdana-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Verdana Bold",
+   "Verdana-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Verdana Bold Italic",
+   "Verdana-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Menlo": [
+  [
+   "Regular",
+   "Menlo Regular",
+   "Menlo-Regular",
+   5,
+   0,
+   1,
+   0
+  ],
+  [
+   "Italic",
+   "Menlo Italic",
+   "Menlo-Italic",
+   5,
+   1,
+   1,
+   0
+  ],
+  [
+   "Bold",
+   "Menlo Bold",
+   "Menlo-Bold",
+   9,
+   0,
+   1,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Menlo Bold Italic",
+   "Menlo-BoldItalic",
+   9,
+   1,
+   1,
+   0
+  ]
+ ],
+ "Monaco": [
+  [
+   "Regular",
+   "Monaco",
+   "Monaco",
+   5,
+   0,
+   1,
+   0
+  ]
+ ],
+ "Courier New": [
+  [
+   "Regular",
+   "Courier New",
+   "CourierNewPSMT",
+   5,
+   0,
+   1,
+   0
+  ],
+  [
+   "Italic",
+   "Courier New Italic",
+   "CourierNewPS-ItalicMT",
+   5,
+   1,
+   1,
+   0
+  ],
+  [
+   "Bold",
+   "Courier New Bold",
+   "CourierNewPS-BoldMT",
+   9,
+   0,
+   1,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Courier New Bold Italic",
+   "CourierNewPS-BoldItalicMT",
+   9,
+   1,
+   1,
+   0
+  ]
+ ],
+ "Helvetica Neue": [
+  [
+   "Regular",
+   "Helvetica Neue",
+   "HelveticaNeue",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Helvetica Neue Italic",
+   "HelveticaNeue-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "UltraLight",
+   "Helvetica Neue UltraLight",
+   "HelveticaNeue-UltraLight",
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "UltraLight Italic",
+   "Helvetica Neue UltraLight Italic",
+   "HelveticaNeue-UltraLightItalic",
+   2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Thin",
+   "Helvetica Neue Thin",
+   "HelveticaNeue-Thin",
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Thin Italic",
+   "Helvetica Neue Thin Italic",
+   "HelveticaNeue-ThinItalic",
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Light",
+   "Helvetica Neue Light",
+   "HelveticaNeue-Light",
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Light Italic",
+   "Helvetica Neue Light Italic",
+   "HelveticaNeue-LightItalic",
+   3,
+   1,
+   0,
+   0
+  ],
+  [
+   "Medium",
+   "Helvetica Neue Medium",
+   "HelveticaNeue-Medium",
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   "Medium Italic",
+   "Helvetica Neue Medium Italic",
+   "HelveticaNeue-MediumItalic",
+   6,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Helvetica Neue Bold",
+   "HelveticaNeue-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Helvetica Neue Bold Italic",
+   "HelveticaNeue-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ],
+  [
+   "Condensed Bold",
+   "Helvetica Neue Condensed Bold",
+   "HelveticaNeue-CondensedBold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed Black",
+   "Helvetica Neue Condensed Black",
+   "HelveticaNeue-CondensedBlack",
+   11,
+   0,
+   0,
+   0
+  ]
+ ],
+ "Avenir Next": [
+  [
+   "Regular",
+   "Avenir Next Regular",
+   "AvenirNext-Regular",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Avenir Next Italic",
+   "AvenirNext-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Ultra Light",
+   "Avenir Next Ultra Light",
+   "AvenirNext-UltraLight",
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   "Ultra Light Italic",
+   "Avenir Next Ultra Light Italic",
+   "AvenirNext-UltraLightItalic",
+   2,
+   1,
+   0,
+   0
+  ],
+  [
+   "Medium",
+   "Avenir Next Medium",
+   "AvenirNext-Medium",
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   "Medium Italic",
+   "Avenir Next Medium Italic",
+   "AvenirNext-MediumItalic",
+   6,
+   1,
+   0,
+   0
+  ],
+  [
+   "Demi Bold",
+   "Avenir Next Demi Bold",
+   "AvenirNext-DemiBold",
+   8,
+   0,
+   0,
+   0
+  ],
+  [
+   "Demi Bold Italic",
+   "Avenir Next Demi Bold Italic",
+   "AvenirNext-DemiBoldItalic",
+   8,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Avenir Next Bold",
+   "AvenirNext-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Avenir Next Bold Italic",
+   "AvenirNext-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ],
+  [
+   "Heavy",
+   "Avenir Next Heavy",
+   "AvenirNext-Heavy",
+   10,
+   0,
+   0,
+   0
+  ],
+  [
+   "Heavy Italic",
+   "Avenir Next Heavy Italic",
+   "AvenirNext-HeavyItalic",
+   10,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Songti SC": [
+  [
+   "Regular",
+   "Songti SC Regular",
+   "STSongti-SC-Regular",
+   5,
+   0,
+   0,
+   1
+  ],
+  [
+   "Light",
+   "Songti SC Light",
+   "STSongti-SC-Light",
+   3,
+   0,
+   0,
+   1
+  ],
+  [
+   "Bold",
+   "Songti SC Bold",
+   "STSongti-SC-Bold",
+   9,
+   0,
+   0,
+   1
+  ],
+  [
+   "Black",
+   "Songti SC Black",
+   "STSongti-SC-Black",
+   11,
+   0,
+   0,
+   1
+  ]
+ ],
+ "PingFang SC": [
+  [
+   "Regular",
+   "PingFang SC Regular",
+   "PingFangSC-Regular",
+   5,
+   0,
+   0,
+   1
+  ],
+  [
+   "Ultralight",
+   "PingFang SC Ultralight",
+   "PingFangSC-Ultralight",
+   2,
+   0,
+   0,
+   1
+  ],
+  [
+   "Thin",
+   "PingFang SC Thin",
+   "PingFangSC-Thin",
+   3,
+   0,
+   0,
+   1
+  ],
+  [
+   "Light",
+   "PingFang SC Light",
+   "PingFangSC-Light",
+   3,
+   0,
+   0,
+   1
+  ],
+  [
+   "Medium",
+   "PingFang SC Medium",
+   "PingFangSC-Medium",
+   6,
+   0,
+   0,
+   1
+  ],
+  [
+   "Semibold",
+   "PingFang SC Semibold",
+   "PingFangSC-Semibold",
+   8,
+   0,
+   0,
+   1
+  ]
+ ],
+ "Hiragino Sans": [
+  [
+   "W0",
+   "Hiragino Sans W0",
+   "HiraginoSans-W0",
+   2,
+   0,
+   0,
+   1
+  ],
+  [
+   "W1",
+   "Hiragino Sans W1",
+   "HiraginoSans-W1",
+   3,
+   0,
+   0,
+   1
+  ],
+  [
+   "W2",
+   "Hiragino Sans W2",
+   "HiraginoSans-W2",
+   3,
+   0,
+   0,
+   1
+  ],
+  [
+   "W3",
+   "Hiragino Sans W3",
+   "HiraginoSans-W3",
+   4,
+   0,
+   0,
+   1
+  ],
+  [
+   "W4",
+   "Hiragino Sans W4",
+   "HiraginoSans-W4",
+   5,
+   0,
+   0,
+   1
+  ],
+  [
+   "W5",
+   "Hiragino Sans W5",
+   "HiraginoSans-W5",
+   6,
+   0,
+   0,
+   1
+  ],
+  [
+   "W6",
+   "Hiragino Sans W6",
+   "HiraginoSans-W6",
+   8,
+   0,
+   0,
+   1
+  ],
+  [
+   "W7",
+   "Hiragino Sans W7",
+   "HiraginoSans-W7",
+   9,
+   0,
+   0,
+   1
+  ],
+  [
+   "W8",
+   "Hiragino Sans W8",
+   "HiraginoSans-W8",
+   10,
+   0,
+   0,
+   1
+  ],
+  [
+   "W9",
+   "Hiragino Sans W9",
+   "HiraginoSans-W9",
+   12,
+   0,
+   0,
+   1
+  ]
+ ],
+ "Trebuchet MS": [
+  [
+   "Regular",
+   "Trebuchet MS",
+   "TrebuchetMS",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Trebuchet MS Italic",
+   "TrebuchetMS-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Trebuchet MS Bold",
+   "TrebuchetMS-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Trebuchet MS Bold Italic",
+   "Trebuchet-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ]
+ ],
+ "Futura": [
+  [
+   "Medium",
+   "Futura Medium",
+   "Futura-Medium",
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   "Medium Italic",
+   "Futura Medium Italic",
+   "Futura-MediumItalic",
+   6,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Futura Bold",
+   "Futura-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed Medium",
+   "Futura Condensed Medium",
+   "Futura-CondensedMedium",
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed ExtraBold",
+   "Futura Condensed ExtraBold",
+   "Futura-CondensedExtraBold",
+   11,
+   0,
+   0,
+   0
+  ]
+ ],
+ "Optima": [
+  [
+   "Regular",
+   "Optima Regular",
+   "Optima-Regular",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Italic",
+   "Optima Italic",
+   "Optima-Italic",
+   5,
+   1,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "Optima Bold",
+   "Optima-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold Italic",
+   "Optima Bold Italic",
+   "Optima-BoldItalic",
+   9,
+   1,
+   0,
+   0
+  ],
+  [
+   "ExtraBlack",
+   "Optima ExtraBlack",
+   "Optima-ExtraBlack",
+   11,
+   0,
+   0,
+   0
+  ]
+ ],
+ "American Typewriter": [
+  [
+   "Regular",
+   "American Typewriter",
+   "AmericanTypewriter",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Light",
+   "American Typewriter Light",
+   "AmericanTypewriter-Light",
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Semibold",
+   "American Typewriter Semibold",
+   "AmericanTypewriter-Semibold",
+   8,
+   0,
+   0,
+   0
+  ],
+  [
+   "Bold",
+   "American Typewriter Bold",
+   "AmericanTypewriter-Bold",
+   9,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed",
+   "American Typewriter Condensed",
+   "AmericanTypewriter-Condensed",
+   5,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed Light",
+   "American Typewriter Condensed Light",
+   "AmericanTypewriter-CondensedLight",
+   3,
+   0,
+   0,
+   0
+  ],
+  [
+   "Condensed Bold",
+   "American Typewriter Condensed Bold",
+   "AmericanTypewriter-CondensedBold",
+   9,
+   0,
+   0,
+   0
+  ]
+ ]
+}

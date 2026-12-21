@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "08",
+    "name": "Silver & Graphite",
+    "note": "Original · quiet monochrome with neutral silver.",
+    "light": [
+      "#F5F5F3",
+      "#292A29",
+      "#575957"
+    ],
+    "dark": [
+      "#202120",
+      "#E7E7E2",
+      "#B9C1B9"
+    ],
+    "zhName": "银盐石墨",
+    "zhNote": "经典 · 安静的黑白灰，搭配中性银色。",
+    "column": 0,
+    "row": 0
+  },
+  {
+    "id": "23",
+    "name": "Porcelain Clay",
+    "zhName": "陶土瓷白",
+    "note": "Near-white paper and soft charcoal, with a trace of copper.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的赤铜点缀",
+    "light": [
+      "#F7F6F6",
+      "#26211F",
+      "#675851"
+    ],
+    "dark": [
+      "#2D2928",
+      "#E7E4E2",
+      "#BBB0AA"
+    ],
+    "column": 2,
+    "row": 0
+  },
+  {
+    "id": "13",
+    "name": "Champagne Ivory",
+    "note": "Pale stationery, taupe ink, and soft champagne. The lightest, most understated gold direction.",
+    "light": [
+      "#FAF7EF",
+      "#3B342A",
+      "#8A682D"
+    ],
+    "dark": [
+      "#28251F",
+      "#F1EADC",
+      "#CCB589"
+    ],
+    "zhName": "香槟象牙",
+    "zhNote": "浅色信纸、灰褐墨水与柔和香槟金，最轻盈克制的金色方案。",
+    "column": 4,
+    "row": 0
+  },
+  {
+    "id": "30",
+    "name": "Limestone Olive",
+    "zhName": "灰岩橄榄",
+    "note": "Near-white paper and soft charcoal, with a trace of olive.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的橄榄绿点缀",
+    "light": [
+      "#F6F7F6",
+      "#25261F",
+      "#636751"
+    ],
+    "dark": [
+      "#2C2D28",
+      "#E6E7E2",
+      "#B8BBAA"
+    ],
+    "column": 6,
+    "row": 0
+  },
+  {
+    "id": "35",
+    "name": "Celadon Chalk",
+    "zhName": "青瓷粉白",
+    "note": "Near-white paper and soft charcoal, with a trace of leaf green.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的草木绿点缀",
+    "light": [
+      "#F6F7F6",
+      "#1F2620",
+      "#516755"
+    ],
+    "dark": [
+      "#282D29",
+      "#E2E7E3",
+      "#AABBAD"
+    ],
+    "column": 8,
+    "row": 0
+  },
+  {
+    "id": "40",
+    "name": "Jade Mist",
+    "zhName": "玉色薄雾",
+    "note": "Near-white paper and soft charcoal, with a trace of jade green.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的青玉绿点缀",
+    "light": [
+      "#F6F7F6",
+      "#1F2623",
+      "#51675F"
+    ],
+    "dark": [
+      "#282D2B",
+      "#E2E7E5",
+      "#AABBB5"
+    ],
+    "column": 10,
+    "row": 0
+  },
+  {
+    "id": "45",
+    "name": "Porcelain Tide",
+    "zhName": "潮汐瓷白",
+    "note": "Near-white paper and soft charcoal, with a trace of blue-green.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的青碧点缀",
+    "light": [
+      "#F6F7F7",
+      "#1F2526",
+      "#516567"
+    ],
+    "dark": [
+      "#282C2D",
+      "#E2E7E7",
+      "#AABABB"
+    ],
+    "column": 12,
+    "row": 0
+  },
+  {
+    "id": "49",
+    "name": "Blue Chalk",
+    "zhName": "蓝灰粉白",
+    "note": "Near-white paper and soft charcoal, with a trace of ink blue.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的墨蓝点缀",
+    "light": [
+      "#F6F6F7",
+      "#1F2226",
+      "#515B67"
+    ],
+    "dark": [
+      "#282A2D",
+      "#E2E4E7",
+      "#AAB2BB"
+    ],
+    "column": 14,
+    "row": 0
+  },
+  {
+    "id": "53",
+    "name": "Indigo Haze",
+    "zhName": "靛青薄雾",
+    "note": "Near-white paper and soft charcoal, with a trace of indigo.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的靛青点缀",
+    "light": [
+      "#F6F6F7",
+      "#1F1F26",
+      "#515167"
+    ],
+    "dark": [
+      "#28282D",
+      "#E2E2E7",
+      "#AAAABB"
+    ],
+    "column": 16,
+    "row": 0
+  },
+  {
+    "id": "59",
+    "name": "Lavender Chalk",
+    "zhName": "薰衣草粉白",
+    "note": "Near-white paper and soft charcoal, with a trace of violet.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的鸢尾紫点缀",
+    "light": [
+      "#F6F6F7",
+      "#221F26",
+      "#5B5167"
+    ],
+    "dark": [
+      "#2A282D",
+      "#E4E2E7",
+      "#B2AABB"
+    ],
+    "column": 18,
+    "row": 0
+  },
+  {
+    "id": "64",
+    "name": "Mauve Porcelain",
+    "zhName": "灰紫瓷",
+    "note": "Near-white paper and soft charcoal, with a trace of plum.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的梅紫点缀",
+    "light": [
+      "#F7F6F7",
+      "#261F26",
+      "#675166"
+    ],
+    "dark": [
+      "#2D282D",
+      "#E7E2E7",
+      "#BBAABB"
+    ],
+    "column": 20,
+    "row": 0
+  },
+  {
+    "id": "69",
+    "name": "Blush Chalk",
+    "zhName": "胭脂粉白",
+    "note": "Near-white paper and soft charcoal, with a trace of wine red.",
+    "zhNote": "近白纸色与柔炭底色，以浅浅的酒红点缀",
+    "light": [
+      "#F7F6F6",
+      "#261F21",
+      "#675156"
+    ],
+    "dark": [
+      "#2D2829",
+      "#E7E2E3",
+      "#BBAAAE"
+    ],
+    "column": 22,
+    "row": 0
+  },
+  {
+    "id": "19",
+    "name": "Pewter Linen",
+    "zhName": "锡灰亚麻",
+    "note": "Pale tinted paper and softened dark ink, paired with muted silver-grey.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和银灰",
+    "light": [
+      "#F5F5F4",
+      "#252420",
+      "#5E5B55"
+    ],
+    "dark": [
+      "#262624",
+      "#E5E4E2",
+      "#B9B6B2"
+    ],
+    "column": 0,
+    "row": 1
+  },
+  {
+    "id": "24",
+    "name": "Apricot Paper",
+    "zhName": "杏色信笺",
+    "note": "Pale tinted paper and softened dark ink, paired with muted copper.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和赤铜",
+    "light": [
+      "#F6F4F4",
+      "#28221E",
+      "#6E5545"
+    ],
+    "dark": [
+      "#292522",
+      "#E7E3E0",
+      "#C5B2A5"
+    ],
+    "column": 2,
+    "row": 1
+  },
+  {
+    "id": "27",
+    "name": "Champagne Linen",
+    "zhName": "香槟亚麻",
+    "note": "Pale tinted paper and softened dark ink, paired with muted champagne gold.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和香槟金",
+    "light": [
+      "#F6F5F4",
+      "#28261E",
+      "#6E6445"
+    ],
+    "dark": [
+      "#292722",
+      "#E7E5E0",
+      "#C5BDA5"
+    ],
+    "column": 4,
+    "row": 1
+  },
+  {
+    "id": "31",
+    "name": "Sage Parchment",
+    "zhName": "鼠尾草纸",
+    "note": "Pale tinted paper and softened dark ink, paired with muted olive.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和橄榄绿",
+    "light": [
+      "#F5F6F4",
+      "#26281E",
+      "#646E45"
+    ],
+    "dark": [
+      "#272922",
+      "#E5E7E0",
+      "#BDC5A5"
+    ],
+    "column": 6,
+    "row": 1
+  },
+  {
+    "id": "36",
+    "name": "Fern Linen",
+    "zhName": "蕨色亚麻",
+    "note": "Pale tinted paper and softened dark ink, paired with muted leaf green.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和草木绿",
+    "light": [
+      "#F4F6F4",
+      "#1E2820",
+      "#456E4F"
+    ],
+    "dark": [
+      "#222923",
+      "#E0E7E2",
+      "#A5C5AD"
+    ],
+    "column": 8,
+    "row": 1
+  },
+  {
+    "id": "41",
+    "name": "Sea Glass",
+    "zhName": "海玻璃",
+    "note": "Pale tinted paper and softened dark ink, paired with muted jade green.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和青玉绿",
+    "light": [
+      "#F4F6F5",
+      "#1E2825",
+      "#456E61"
+    ],
+    "dark": [
+      "#222927",
+      "#E0E7E5",
+      "#A5C5BB"
+    ],
+    "column": 10,
+    "row": 1
+  },
+  {
+    "id": "18",
+    "name": "Petrol Palladium",
+    "note": "Petrol-blue enamel and pale palladium. A cool metal alternative with an inky foundation.",
+    "light": [
+      "#EEF3F1",
+      "#263A3C",
+      "#4D6D70"
+    ],
+    "dark": [
+      "#152A2E",
+      "#DEEBE7",
+      "#A8C5C2"
+    ],
+    "zhName": "深海钯银",
+    "zhNote": "深海蓝珐琅与浅钯银，以浓墨打底的冷调金属方案。",
+    "column": 12,
+    "row": 1
+  },
+  {
+    "id": "50",
+    "name": "Harbor Paper",
+    "zhName": "港湾信笺",
+    "note": "Pale tinted paper and softened dark ink, paired with muted ink blue.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和墨蓝",
+    "light": [
+      "#F4F4F6",
+      "#1E2228",
+      "#45566E"
+    ],
+    "dark": [
+      "#222529",
+      "#E0E3E7",
+      "#A5B2C5"
+    ],
+    "column": 14,
+    "row": 1
+  },
+  {
+    "id": "54",
+    "name": "Periwinkle Paper",
+    "zhName": "长春花笺",
+    "note": "Pale tinted paper and softened dark ink, paired with muted indigo.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和靛青",
+    "light": [
+      "#F4F4F6",
+      "#1F1E28",
+      "#47456E"
+    ],
+    "dark": [
+      "#222229",
+      "#E0E0E7",
+      "#A7A5C5"
+    ],
+    "column": 16,
+    "row": 1
+  },
+  {
+    "id": "60",
+    "name": "Lilac Linen",
+    "zhName": "丁香亚麻",
+    "note": "Pale tinted paper and softened dark ink, paired with muted violet.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和鸢尾紫",
+    "light": [
+      "#F5F4F6",
+      "#231E28",
+      "#5B456E"
+    ],
+    "dark": [
+      "#252229",
+      "#E4E0E7",
+      "#B6A5C5"
+    ],
+    "column": 18,
+    "row": 1
+  },
+  {
+    "id": "65",
+    "name": "Orchid Paper",
+    "zhName": "兰色纸",
+    "note": "Pale tinted paper and softened dark ink, paired with muted plum.",
+    "zhNote": "微染纸色与柔化深墨，搭配低饱和梅紫",
+    "light": [
+      "#F6F4F5",
+      "#281E27",
+      "#6E456A"
+    ],
+    "dark": [
+      "#292228",
+      "#E7E0E7",
+      "#C5A5C2"
+    ],
+    "column": 20,
+    "row": 1
+  },
+  {
+    "id": "06",
+    "name": "Burgundy Parchment",
+    "note": "Original · warm parchment with wine-red ink.",
+    "light": [
+      "#F8F0E5",
+      "#392C30",
+      "#873C50"
+    ],
+    "dark": [
+      "#291F24",
+      "#EEDFD7",
+      "#D39BAB"
+    ],
+    "zhName": "羊皮酒红",
+    "zhNote": "经典 · 温暖羊皮纸与酒红墨水。",
+    "column": 22,
+    "row": 1
+  },
+  {
+    "id": "15",
+    "name": "Graphite Platinum",
+    "note": "Graphite with cool platinum-blue accents. Precise, restrained, and distinctly metallic.",
+    "light": [
+      "#F1F3F2",
+      "#2D3335",
+      "#526D77"
+    ],
+    "dark": [
+      "#1E2327",
+      "#E2E7E9",
+      "#AFC2CB"
+    ],
+    "zhName": "石墨铂银",
+    "zhNote": "石墨灰搭配冷调铂蓝，精确、克制，有鲜明的金属气质。",
+    "column": 0,
+    "row": 2
+  },
+  {
+    "id": "01",
+    "name": "Warm Paper",
+    "note": "Original · cream paper and terracotta accents.",
+    "light": [
+      "#F7F4ED",
+      "#302B27",
+      "#A65338"
+    ],
+    "dark": [
+      "#24211F",
+      "#EDE5D8",
+      "#D99A78"
+    ],
+    "zhName": "暖纸陶土",
+    "zhNote": "经典 · 奶油纸张与陶土色点缀。",
+    "column": 2,
+    "row": 2
+  },
+  {
+    "id": "17",
+    "name": "Sepia Manuscript",
+    "note": "Cream manuscript paper, sepia ink, and antique bronze. The strongest handwritten-letter mood.",
+    "light": [
+      "#F4EBD8",
+      "#443324",
+      "#80603A"
+    ],
+    "dark": [
+      "#29251B",
+      "#E8DBC1",
+      "#C3A374"
+    ],
+    "zhName": "褐墨手稿",
+    "zhNote": "奶油色手稿纸、褐墨与古铜，最接近亲笔书信的温度。",
+    "column": 4,
+    "row": 2
+  },
+  {
+    "id": "32",
+    "name": "Olive Etching",
+    "zhName": "橄榄蚀刻",
+    "note": "Quiet paper, dark editorial ink, and a measured olive accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的橄榄绿强调色",
+    "light": [
+      "#F3F4F0",
+      "#282A1D",
+      "#677138"
+    ],
+    "dark": [
+      "#23251C",
+      "#E6E8DD",
+      "#C6CEA1"
+    ],
+    "column": 6,
+    "row": 2
+  },
+  {
+    "id": "37",
+    "name": "Garden Ink",
+    "zhName": "庭园绿墨",
+    "note": "Quiet paper, dark editorial ink, and a measured leaf green accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的草木绿强调色",
+    "light": [
+      "#F0F4F1",
+      "#1D2A1F",
+      "#397445"
+    ],
+    "dark": [
+      "#1C251E",
+      "#DDE8DF",
+      "#A1CEAA"
+    ],
+    "column": 8,
+    "row": 2
+  },
+  {
+    "id": "42",
+    "name": "Viridian Ledger",
+    "zhName": "翠绿账页",
+    "note": "Quiet paper, dark editorial ink, and a measured jade green accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的青玉绿强调色",
+    "light": [
+      "#F0F4F3",
+      "#1D2A25",
+      "#397460"
+    ],
+    "dark": [
+      "#1C2522",
+      "#DDE8E4",
+      "#A1CEBE"
+    ],
+    "column": 10,
+    "row": 2
+  },
+  {
+    "id": "46",
+    "name": "Teal Etching",
+    "zhName": "青碧蚀刻",
+    "note": "Quiet paper, dark editorial ink, and a measured blue-green accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的青碧强调色",
+    "light": [
+      "#F0F4F4",
+      "#1D292A",
+      "#396E74"
+    ],
+    "dark": [
+      "#1C2425",
+      "#DDE7E8",
+      "#A1C9CE"
+    ],
+    "column": 12,
+    "row": 2
+  },
+  {
+    "id": "04",
+    "name": "Oxford Ink",
+    "note": "Original · academic ink blue and cool paper.",
+    "light": [
+      "#F4F5F2",
+      "#252D3A",
+      "#315B80"
+    ],
+    "dark": [
+      "#18212D",
+      "#E4E9EE",
+      "#92B4D4"
+    ],
+    "zhName": "牛津墨蓝",
+    "zhNote": "经典 · 学院气质的墨蓝与冷白纸面。",
+    "column": 14,
+    "row": 2
+  },
+  {
+    "id": "55",
+    "name": "Dusk Ledger",
+    "zhName": "暮色账页",
+    "note": "Quiet paper, dark editorial ink, and a measured indigo accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的靛青强调色",
+    "light": [
+      "#F0F0F4",
+      "#1D1D2A",
+      "#3A3974"
+    ],
+    "dark": [
+      "#1C1C25",
+      "#DDDDE8",
+      "#A2A1CE"
+    ],
+    "column": 16,
+    "row": 2
+  },
+  {
+    "id": "03",
+    "name": "Rose & Iris",
+    "note": "Original · Rosé Pine-inspired mauve and plum.",
+    "light": [
+      "#FAF4ED",
+      "#575279",
+      "#77549A"
+    ],
+    "dark": [
+      "#232136",
+      "#E0DEF4",
+      "#C4A7E7"
+    ],
+    "zhName": "暮玫鸢尾",
+    "zhNote": "经典 · 灵感来自 Rosé Pine 的灰玫与深紫。",
+    "column": 18,
+    "row": 2
+  },
+  {
+    "id": "16",
+    "name": "Aubergine Rose Gold",
+    "note": "Aubergine-black lacquer and muted rose gold. Softer and more expressive than brass.",
+    "light": [
+      "#F6F0F1",
+      "#3F2D3B",
+      "#945A52"
+    ],
+    "dark": [
+      "#291E2A",
+      "#EEDFE8",
+      "#D4A599"
+    ],
+    "zhName": "紫墨玫金",
+    "zhNote": "茄紫黑漆面与低饱和玫瑰金，比黄铜更柔和，也更有个性。",
+    "column": 20,
+    "row": 2
+  },
+  {
+    "id": "70",
+    "name": "Rosewood Ink",
+    "zhName": "蔷薇木墨",
+    "note": "Quiet paper, dark editorial ink, and a measured wine red accent.",
+    "zhNote": "沉静纸色、深色书墨与适量的酒红强调色",
+    "light": [
+      "#F4F0F1",
+      "#2A1D20",
+      "#743947"
+    ],
+    "dark": [
+      "#251C1E",
+      "#E8DDE0",
+      "#CEA1AC"
+    ],
+    "column": 22,
+    "row": 2
+  },
+  {
+    "id": "20",
+    "name": "Slate Etching",
+    "zhName": "板岩蚀刻",
+    "note": "Tinted paper and enamel-dark surfaces, with richer silver-grey accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的银灰勾勒",
+    "light": [
+      "#F0F1F1",
+      "#212327",
+      "#4D535B"
+    ],
+    "dark": [
+      "#1B1C1D",
+      "#DFE1E4",
+      "#B4B8BE"
+    ],
+    "column": 1,
+    "row": 0
+  },
+  {
+    "id": "25",
+    "name": "Copperplate Ink",
+    "zhName": "铜版墨",
+    "note": "Tinted paper and enamel-dark surfaces, with richer copper accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的赤铜勾勒",
+    "light": [
+      "#F4F0EE",
+      "#2D221B",
+      "#7A4B2E"
+    ],
+    "dark": [
+      "#211A16",
+      "#E9E0DA",
+      "#D6B29C"
+    ],
+    "column": 3,
+    "row": 0
+  },
+  {
+    "id": "28",
+    "name": "Brushed Brass",
+    "zhName": "拉丝黄铜",
+    "note": "Tinted paper and enamel-dark surfaces, with richer champagne gold accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的香槟金勾勒",
+    "light": [
+      "#F4F2EE",
+      "#2D281B",
+      "#7A672E"
+    ],
+    "dark": [
+      "#211F16",
+      "#E9E5DA",
+      "#D6C79C"
+    ],
+    "column": 5,
+    "row": 0
+  },
+  {
+    "id": "33",
+    "name": "Moss & Bronze",
+    "zhName": "苔绿青铜",
+    "note": "Tinted paper and enamel-dark surfaces, with richer olive accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的橄榄绿勾勒",
+    "light": [
+      "#F2F4EE",
+      "#292D1B",
+      "#64732C"
+    ],
+    "dark": [
+      "#1F2116",
+      "#E5E9DA",
+      "#C9D69C"
+    ],
+    "column": 7,
+    "row": 0
+  },
+  {
+    "id": "05",
+    "name": "Bamboo Jade",
+    "note": "Your earlier selection · grey-green paper and jade ink.",
+    "light": [
+      "#F3F5EE",
+      "#28362D",
+      "#386650"
+    ],
+    "dark": [
+      "#19261F",
+      "#DFE9DF",
+      "#93BCA0"
+    ],
+    "zhName": "竹影青玉",
+    "zhNote": "你此前的选择 · 灰绿纸张与青玉墨色。",
+    "column": 9,
+    "row": 0
+  },
+  {
+    "id": "11",
+    "name": "Jade & Brass",
+    "note": "Your green preference, refined with aged brass. Deep forest lacquer and pale parchment.",
+    "light": [
+      "#F1F3EA",
+      "#27372D",
+      "#75602C"
+    ],
+    "dark": [
+      "#132820",
+      "#E4E9D9",
+      "#C2AB6C"
+    ],
+    "zhName": "青玉黄铜",
+    "zhNote": "延续你喜欢的绿色，加入古铜金属感；深林漆色搭配浅色纸张。",
+    "column": 11,
+    "row": 0
+  },
+  {
+    "id": "47",
+    "name": "Peacock Nickel",
+    "zhName": "孔雀蓝镍",
+    "note": "Tinted paper and enamel-dark surfaces, with richer blue-green accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的青碧勾勒",
+    "light": [
+      "#EEF3F4",
+      "#1B2B2D",
+      "#2E707A"
+    ],
+    "dark": [
+      "#162021",
+      "#DAE7E9",
+      "#9CCED6"
+    ],
+    "column": 13,
+    "row": 0
+  },
+  {
+    "id": "51",
+    "name": "Cobalt Steel",
+    "zhName": "钴蓝精钢",
+    "note": "Tinted paper and enamel-dark surfaces, with richer ink blue accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的墨蓝勾勒",
+    "light": [
+      "#EEF0F4",
+      "#1B232D",
+      "#2E4F7A"
+    ],
+    "dark": [
+      "#161B21",
+      "#DAE0E9",
+      "#9CB5D6"
+    ],
+    "column": 15,
+    "row": 0
+  },
+  {
+    "id": "56",
+    "name": "Ultramarine Ink",
+    "zhName": "群青墨",
+    "note": "Tinted paper and enamel-dark surfaces, with richer indigo accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的靛青勾勒",
+    "light": [
+      "#EEEEF4",
+      "#1C1B2D",
+      "#322E7A"
+    ],
+    "dark": [
+      "#171621",
+      "#DBDAE9",
+      "#9F9CD6"
+    ],
+    "column": 17,
+    "row": 0
+  },
+  {
+    "id": "61",
+    "name": "Amethyst Silver",
+    "zhName": "紫晶银",
+    "note": "Tinted paper and enamel-dark surfaces, with richer violet accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的鸢尾紫勾勒",
+    "light": [
+      "#F1EEF4",
+      "#241B2D",
+      "#552E7A"
+    ],
+    "dark": [
+      "#1C1621",
+      "#E2DAE9",
+      "#BA9CD6"
+    ],
+    "column": 19,
+    "row": 0
+  },
+  {
+    "id": "66",
+    "name": "Plum Enamel",
+    "zhName": "梅紫珐琅",
+    "note": "Tinted paper and enamel-dark surfaces, with richer plum accents.",
+    "zhNote": "带色纸面与珐琅深底，以更浓的梅紫勾勒",
+    "light": [
+      "#F4EEF3",
+      "#2D1B2C",
+      "#7A2E75"
+    ],
+    "dark": [
+      "#211621",
+      "#E9DAE8",
+      "#D69CD2"
+    ],
+    "column": 21,
+    "row": 0
+  },
+  {
+    "id": "12",
+    "name": "Oxblood & Gilt",
+    "note": "Burgundy leather and gilded edges. Warm, literary, and richer than neutral black.",
+    "light": [
+      "#F6EFEB",
+      "#3B262B",
+      "#815C2E"
+    ],
+    "dark": [
+      "#2B171E",
+      "#F0E2DA",
+      "#D0AB73"
+    ],
+    "zhName": "绯墨描金",
+    "zhNote": "酒红皮革与描金书口，温暖而有书卷气，比纯黑多一层韵味。",
+    "column": 23,
+    "row": 0
+  },
+  {
+    "id": "21",
+    "name": "Carbon Silver",
+    "zhName": "碳墨银线",
+    "note": "Pale ink over a deep surface, edged with polished silver-grey.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的银灰收边",
+    "light": [
+      "#EEEFF0",
+      "#212428",
+      "#485058"
+    ],
+    "dark": [
+      "#161718",
+      "#DEE0E3",
+      "#B5BBC2"
+    ],
+    "column": 1,
+    "row": 1
+  },
+  {
+    "id": "14",
+    "name": "Espresso Copper",
+    "note": "Roasted brown and brushed copper. A warm writing-desk palette with no yellow gold.",
+    "light": [
+      "#F5EFE6",
+      "#3C2C23",
+      "#96592F"
+    ],
+    "dark": [
+      "#2A211C",
+      "#EFE0D1",
+      "#D6A079"
+    ],
+    "zhName": "浓咖赤铜",
+    "zhNote": "烘焙棕与拉丝赤铜，像温暖书桌上的旧钢笔，以红铜替代黄金。",
+    "column": 3,
+    "row": 1
+  },
+  {
+    "id": "09",
+    "name": "Obsidian & Gold",
+    "note": "Recommended · warm black lacquer, old-gold nib, ivory ink. The most classic signature pairing.",
+    "light": [
+      "#F6F1E6",
+      "#30291D",
+      "#80601D"
+    ],
+    "dark": [
+      "#191916",
+      "#EEE4CC",
+      "#C7AA63"
+    ],
+    "zhName": "曜石鎏金",
+    "zhNote": "首推 · 暖黑漆面、古金笔尖与象牙白墨色，经典签名笔的沉稳气质。",
+    "column": 5,
+    "row": 1
+  },
+  {
+    "id": "34",
+    "name": "Verdant Brass",
+    "zhName": "草木黄铜",
+    "note": "Pale ink over a deep surface, edged with polished olive.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的橄榄绿收边",
+    "light": [
+      "#F2F3EB",
+      "#2A2E1B",
+      "#627320"
+    ],
+    "dark": [
+      "#1B1E11",
+      "#E5E8D9",
+      "#D0DE99"
+    ],
+    "column": 7,
+    "row": 1
+  },
+  {
+    "id": "38",
+    "name": "Emerald Steel",
+    "zhName": "祖母绿钢",
+    "note": "Pale ink over a deep surface, edged with polished leaf green.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的草木绿收边",
+    "light": [
+      "#EBF3EC",
+      "#1B2E1F",
+      "#227A35"
+    ],
+    "dark": [
+      "#111E14",
+      "#D9E8DC",
+      "#99DEA8"
+    ],
+    "column": 9,
+    "row": 1
+  },
+  {
+    "id": "43",
+    "name": "Malachite Silver",
+    "zhName": "孔雀石银",
+    "note": "Pale ink over a deep surface, edged with polished jade green.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的青玉绿收边",
+    "light": [
+      "#EBF3F0",
+      "#1B2E28",
+      "#22795C"
+    ],
+    "dark": [
+      "#111E19",
+      "#D9E8E3",
+      "#99DEC7"
+    ],
+    "column": 11,
+    "row": 1
+  },
+  {
+    "id": "48",
+    "name": "Abyssal Alloy",
+    "zhName": "深海合金",
+    "note": "Pale ink over a deep surface, edged with polished blue-green.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的青碧收边",
+    "light": [
+      "#EBF2F3",
+      "#1B2C2E",
+      "#23737D"
+    ],
+    "dark": [
+      "#111C1E",
+      "#D9E6E8",
+      "#99D6DE"
+    ],
+    "column": 13,
+    "row": 1
+  },
+  {
+    "id": "10",
+    "name": "Midnight Nib",
+    "note": "Blue-black fountain-pen ink with champagne hardware. Formal, quiet, and slightly cooler.",
+    "light": [
+      "#F2F3EF",
+      "#202D3F",
+      "#7B622A"
+    ],
+    "dark": [
+      "#141D2B",
+      "#E5E6DE",
+      "#CDB477"
+    ],
+    "zhName": "午夜金尖",
+    "zhNote": "蓝黑钢笔墨水与香槟金笔饰，正式、安静，带一点清冷。",
+    "column": 15,
+    "row": 1
+  },
+  {
+    "id": "57",
+    "name": "Sapphire Alloy",
+    "zhName": "蓝宝合金",
+    "note": "Pale ink over a deep surface, edged with polished indigo.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的靛青收边",
+    "light": [
+      "#EBEBF3",
+      "#1C1B2E",
+      "#26237D"
+    ],
+    "dark": [
+      "#11111E",
+      "#DAD9E8",
+      "#9B99DE"
+    ],
+    "column": 17,
+    "row": 1
+  },
+  {
+    "id": "62",
+    "name": "Violet Titanium",
+    "zhName": "紫罗兰钛",
+    "note": "Pale ink over a deep surface, edged with polished violet.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的鸢尾紫收边",
+    "light": [
+      "#EFEBF3",
+      "#241B2E",
+      "#50237D"
+    ],
+    "dark": [
+      "#17111E",
+      "#E0D9E8",
+      "#BB99DE"
+    ],
+    "column": 19,
+    "row": 1
+  },
+  {
+    "id": "67",
+    "name": "Mulberry Palladium",
+    "zhName": "桑葚钯金",
+    "note": "Pale ink over a deep surface, edged with polished plum.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的梅紫收边",
+    "light": [
+      "#F3EBF3",
+      "#2E1B2D",
+      "#7D2379"
+    ],
+    "dark": [
+      "#1E111D",
+      "#E8D9E7",
+      "#DE99DB"
+    ],
+    "column": 21,
+    "row": 1
+  },
+  {
+    "id": "71",
+    "name": "Garnet Copper",
+    "zhName": "石榴赤铜",
+    "note": "Pale ink over a deep surface, edged with polished wine red.",
+    "zhNote": "深邃底色衬浅色文字，以抛光般的酒红收边",
+    "light": [
+      "#F3EBEC",
+      "#2E1B1F",
+      "#7D2337"
+    ],
+    "dark": [
+      "#1E1114",
+      "#E8D9DC",
+      "#DE99A8"
+    ],
+    "column": 23,
+    "row": 1
+  },
+  {
+    "id": "22",
+    "name": "Onyx Chrome",
+    "zhName": "缟石铬光",
+    "note": "The darkest lacquer in this family, with clear silver-grey highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的银灰亮色",
+    "light": [
+      "#ECEDEE",
+      "#212329",
+      "#444855"
+    ],
+    "dark": [
+      "#121315",
+      "#DCDEE3",
+      "#B9BCC6"
+    ],
+    "column": 1,
+    "row": 2
+  },
+  {
+    "id": "26",
+    "name": "Burnished Sienna",
+    "zhName": "磨砂赭铜",
+    "note": "The darkest lacquer in this family, with clear copper highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的赤铜亮色",
+    "light": [
+      "#F4EBE7",
+      "#2F221B",
+      "#7E3C1B"
+    ],
+    "dark": [
+      "#1A110D",
+      "#E7DDD8",
+      "#E5B399"
+    ],
+    "column": 3,
+    "row": 2
+  },
+  {
+    "id": "29",
+    "name": "Black Gold",
+    "zhName": "黑金漆",
+    "note": "The darkest lacquer in this family, with clear champagne gold highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的香槟金亮色",
+    "light": [
+      "#F4F0E7",
+      "#2F291B",
+      "#7E601B"
+    ],
+    "dark": [
+      "#1A160D",
+      "#E7E2D8",
+      "#E5CE99"
+    ],
+    "column": 5,
+    "row": 2
+  },
+  {
+    "id": "02",
+    "name": "Paper & Olive",
+    "note": "Original · Flexoki-inspired paper, ink, and olive.",
+    "light": [
+      "#FFFCF0",
+      "#100F0F",
+      "#536907"
+    ],
+    "dark": [
+      "#100F0F",
+      "#CECDC3",
+      "#A0AF54"
+    ],
+    "zhName": "纸墨橄榄",
+    "zhNote": "经典 · 灵感来自 Flexoki 的纸墨与橄榄绿。",
+    "column": 7,
+    "row": 2
+  },
+  {
+    "id": "39",
+    "name": "Forest Lacquer",
+    "zhName": "森林漆",
+    "note": "The darkest lacquer in this family, with clear leaf green highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的草木绿亮色",
+    "light": [
+      "#E7F4E9",
+      "#1B2F1F",
+      "#1A7B2C"
+    ],
+    "dark": [
+      "#0D1A0F",
+      "#D8E7DB",
+      "#99E5A7"
+    ],
+    "column": 9,
+    "row": 2
+  },
+  {
+    "id": "44",
+    "name": "Imperial Jade",
+    "zhName": "翡翠深庭",
+    "note": "The darkest lacquer in this family, with clear jade green highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的青玉绿亮色",
+    "light": [
+      "#E7F4EF",
+      "#1B2F28",
+      "#1A7956"
+    ],
+    "dark": [
+      "#0D1A15",
+      "#D8E7E1",
+      "#99E5C9"
+    ],
+    "column": 11,
+    "row": 2
+  },
+  {
+    "id": "07",
+    "name": "Sun & Deep Sea",
+    "note": "Original · Solarized-inspired paper and deep teal.",
+    "light": [
+      "#FDF6E3",
+      "#475B62",
+      "#176D73"
+    ],
+    "dark": [
+      "#002B36",
+      "#B8CFCC",
+      "#69BBB5"
+    ],
+    "zhName": "日光深海",
+    "zhNote": "经典 · 灵感来自 Solarized 的浅纸与深青。",
+    "column": 13,
+    "row": 2
+  },
+  {
+    "id": "52",
+    "name": "Prussian Lacquer",
+    "zhName": "普鲁士蓝漆",
+    "note": "The darkest lacquer in this family, with clear ink blue highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的墨蓝亮色",
+    "light": [
+      "#E7EDF4",
+      "#1B252F",
+      "#1B4B7E"
+    ],
+    "dark": [
+      "#0D131A",
+      "#D8DFE7",
+      "#99BEE5"
+    ],
+    "column": 15,
+    "row": 2
+  },
+  {
+    "id": "58",
+    "name": "Midnight Indigo",
+    "zhName": "午夜靛青",
+    "note": "The darkest lacquer in this family, with clear indigo highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的靛青亮色",
+    "light": [
+      "#E7E7F4",
+      "#1B1B2F",
+      "#1B1B7E"
+    ],
+    "dark": [
+      "#0D0D1A",
+      "#D8D8E7",
+      "#9999E5"
+    ],
+    "column": 17,
+    "row": 2
+  },
+  {
+    "id": "63",
+    "name": "Royal Iris",
+    "zhName": "深紫鸢尾",
+    "note": "The darkest lacquer in this family, with clear violet highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的鸢尾紫亮色",
+    "light": [
+      "#EDE7F4",
+      "#241B2F",
+      "#491B7E"
+    ],
+    "dark": [
+      "#130D1A",
+      "#DFD8E7",
+      "#BD99E5"
+    ],
+    "column": 19,
+    "row": 2
+  },
+  {
+    "id": "68",
+    "name": "Blackcurrant Lacquer",
+    "zhName": "黑醋栗漆",
+    "note": "The darkest lacquer in this family, with clear plum highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的梅紫亮色",
+    "light": [
+      "#F4E7F3",
+      "#2F1B2E",
+      "#7E1B7D"
+    ],
+    "dark": [
+      "#1A0D1A",
+      "#E7D8E7",
+      "#E599E4"
+    ],
+    "column": 21,
+    "row": 2
+  },
+  {
+    "id": "72",
+    "name": "Crimson Lacquer",
+    "zhName": "绯红漆",
+    "note": "The darkest lacquer in this family, with clear wine red highlights.",
+    "zhNote": "这一色系最深的漆底，搭配清晰的酒红亮色",
+    "light": [
+      "#F4E7EA",
+      "#2F1B20",
+      "#7E1B34"
+    ],
+    "dark": [
+      "#1A0D10",
+      "#E7D8DC",
+      "#E599AC"
+    ],
+    "column": 23,
+    "row": 2
+  }
+]

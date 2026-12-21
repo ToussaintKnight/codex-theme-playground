@@ -1,0 +1,30 @@
+/* Copy this sheet and grain.png together. The class alone uses the smoke preset.
+   A component may override relative positioning (for example, position: fixed). */
+:where(.frosted-panel) {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--fp-corner, 20px);
+  background: transparent;
+}
+.frosted-panel::before,
+.frosted-panel::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.frosted-panel::before {
+  z-index: -2;
+  -webkit-backdrop-filter: var(--fp-backdrop, blur(45.6px));
+  backdrop-filter: var(--fp-backdrop, blur(45.6px));
+  background: var(--fp-film, linear-gradient(135deg,
+    rgba(106,114,118,.229216) 0%, rgba(79,88,93,.188616) 26%, rgba(65,75,80,.174) 70%));
+  box-shadow: inset 0 0 0 .5px rgba(255,255,255,var(--fp-rim-alpha, .051736));
+}
+.frosted-panel::after {
+  z-index: -1;
+  opacity: var(--fp-grain-opacity, .021112);
+  background: url("./grain.png") repeat;
+  background-size: var(--fp-grain-tile, 37.76px) var(--fp-grain-tile, 37.76px);
+}

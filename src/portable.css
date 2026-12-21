@@ -1,0 +1,25 @@
+#drag{padding:0 16px;display:flex;align-items:center;gap:9px;pointer-events:none;line-height:18px}
+#drag b{font:600 13px system-ui,sans-serif}
+#drag span{font:600 9px system-ui,sans-serif;letter-spacing:1px;border:1px solid var(--line);padding:1px 5px;border-radius:5px;color:var(--muted)}
+#utility button{font-family:system-ui,sans-serif}
+#utility .shelf #compare{font-size:11.5px}
+#utility .actions button{font-size:12.5px}
+#utility .shelf .dot{flex-shrink:0}
+#sample .bubble{overflow-wrap:anywhere}
+#modal #outputCode{margin-top:4px}
+#sidebar .quickMode button{font-size:12px}
+@media(max-width:960px){#utility .actions button{font-size:11px}}
+@media(max-width:780px){#stage:not(:has(#side[hidden])) #main{padding-right:0}#mobileNav{z-index:11}#mobileNav:after{content:"Menu";padding-left:2px;font:11px system-ui}#mobileNav{width:70px}#preview .previewTop{padding-left:84px}body.openNav #mobileNav{left:12px}}
+@media(max-width:475px){#modal{max-height:91vh}#modal #body{padding-inline:15px}.previewTop .tabs{flex-wrap:wrap}#toast{width:86%;max-width:86%}}
+#utility{grid-template-columns:minmax(0,1fr);min-width:0}
+#utility .shelf{min-width:0}
+#utility #paletteName{min-width:0;max-width:100%}
+#utility .shelf button[data-icon]{width:27px}
+#utility .actions button{min-width:0}
+#utility .actions .primary{flex:1.16}
+#utility .shelf .clip{font-size:12px}
+#sample .sampleHeader span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sample pre{overflow:hidden;text-overflow:ellipsis}
+#modal #status:empty{display:none}
+#modal .faceMark{overflow:hidden}
+@media(max-width:1120px){#utility .shelf button[data-icon]{width:25px}#utility .actions button{font-size:11.5px}}
